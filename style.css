@@ -1,26 +1,27 @@
 /* tino science - site styles
+   color scheme: tino science logo colors: dark blue bars, light blue tints, yellow buttons, red small labels
    everything in :root is a "design token". change a value here and it
    updates on every page. the whole color scheme lives in this block, so
    a new scheme only needs new values here (plus the atom colors at the
    top of atom.js and the theme-color line in each html file) */
 :root {
-  --navy: #0F1B33;            /* main dark color: top bar, hero, footer */
-  --navy-rgb: 15, 27, 51;     /* same color as --navy, written as r, g, b for see-through shadows */
-  --navy-2: #182847;          /* slighty lighter navy, used in gradients */
-  --navy-deep: #0A1325;       /* darkest strip at the very bottom of the footer */
+  --navy: #0D3773;            /* main dark color (dark blue from the logo text): top bar, hero, footer */
+  --navy-rgb: 13, 55, 115;    /* same color as --navy, written as r, g, b for see-through shadows */
+  --navy-2: #1B4F9C;          /* lighter version of the main dark color, used in gradients */
+  --navy-deep: #082655;       /* darkest strip at the very bottom of the footer */
   --bg: #FFFFFF;
-  --bg-soft: #F8FAFC;         /* very light tint behind some panels */
+  --bg-soft: #F0F6FF;         /* very light tint behind some panels */
   --surface: #FFFFFF;
-  --border: #DDE1E8;
-  --text: #3D4656;
-  --heading: #0F1B33;
-  --accent: #C9A227;          /* gold: buttons and highlights */
-  --accent-rgb: 201, 162, 39; /* same color as --accent, written as r, g, b for glows */
-  --accent-hover: #d9b33a;    /* button color when the mouse is over it */
-  --accent-text: #8A6E12;     /* darker gold for small text on light backgrounds */
+  --border: #D3DFF2;
+  --text: #3C4A62;
+  --heading: #0D3773;
+  --accent: #F6B73C;          /* yellow from the logo electrons: buttons and highlights */
+  --accent-rgb: 246, 183, 60; /* same color as --accent, written as r, g, b for glows */
+  --accent-hover: #FAC75F;    /* button color when the mouse is over it */
+  --accent-text: #C23B31;     /* red from the logo nucleus, for small text on light backgrounds */
   --accent-soft: rgba(var(--accent-rgb), 0.14);
-  --on-navy: #E8ECF4;         /* light text on navy */
-  --on-navy-muted: #B6BFD1;   /* quieter body text on navy */
+  --on-navy: #EDF3FC;         /* light text on the dark color */
+  --on-navy-muted: #BCD0F0;   /* quieter body text on the dark color */
   --radius: 6px;
   --max: 1120px;
   --font-head: "Inter", system-ui, sans-serif;

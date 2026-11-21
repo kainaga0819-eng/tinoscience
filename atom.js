@@ -7,9 +7,9 @@
 
 const THREE_URL = 'https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js';
 
-const GOLD = 0xc9a227;       // matches --accent in style.css
-const NAVY_LIGHT = 0x3a4f80; // lighter navy so the nucleus reads against the dark hero
-const RING = 0xdfe6f5;
+const GOLD = 0xf6b73c;       // matches --accent in style.css
+const NAVY_LIGHT = 0xf4665c; // red nucleus like the logo
+const RING = 0x8fb1e3;
 
 window.mountAtom = async function mountAtom(container) {
   const THREE = await import(THREE_URL);
