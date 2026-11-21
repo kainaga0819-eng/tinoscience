@@ -1,26 +1,27 @@
 /* tino science - site styles
+   color scheme: school colors, maroon version: maroon bars, gold buttons, gray text
    everything in :root is a "design token". change a value here and it
    updates on every page. the whole color scheme lives in this block, so
    a new scheme only needs new values here (plus the atom colors at the
    top of atom.js and the theme-color line in each html file) */
 :root {
-  --navy: #0F1B33;            /* main dark color: top bar, hero, footer */
-  --navy-rgb: 15, 27, 51;     /* same color as --navy, written as r, g, b for see-through shadows */
-  --navy-2: #182847;          /* slighty lighter navy, used in gradients */
-  --navy-deep: #0A1325;       /* darkest strip at the very bottom of the footer */
+  --navy: #6B1426;            /* main dark color (maroon): top bar, hero, footer */
+  --navy-rgb: 107, 20, 38;    /* same color as --navy, written as r, g, b for see-through shadows */
+  --navy-2: #8A1E30;          /* lighter version of the main dark color, used in gradients */
+  --navy-deep: #4D0D1A;       /* darkest strip at the very bottom of the footer */
   --bg: #FFFFFF;
-  --bg-soft: #F8FAFC;         /* very light tint behind some panels */
+  --bg-soft: #F7F7F8;         /* very light tint behind some panels */
   --surface: #FFFFFF;
-  --border: #DDE1E8;
-  --text: #3D4656;
-  --heading: #0F1B33;
-  --accent: #C9A227;          /* gold: buttons and highlights */
-  --accent-rgb: 201, 162, 39; /* same color as --accent, written as r, g, b for glows */
-  --accent-hover: #d9b33a;    /* button color when the mouse is over it */
-  --accent-text: #8A6E12;     /* darker gold for small text on light backgrounds */
+  --border: #DCDDDF;
+  --text: #4A4D52;
+  --heading: #2B2D31;
+  --accent: #FDB927;          /* gold: buttons and highlights */
+  --accent-rgb: 253, 185, 39; /* same color as --accent, written as r, g, b for glows */
+  --accent-hover: #FFC94F;    /* button color when the mouse is over it */
+  --accent-text: #8A1E30;     /* maroon, for small text on light backgrounds */
   --accent-soft: rgba(var(--accent-rgb), 0.14);
-  --on-navy: #E8ECF4;         /* light text on navy */
-  --on-navy-muted: #B6BFD1;   /* quieter body text on navy */
+  --on-navy: #F6ECEE;         /* light text on the dark color */
+  --on-navy-muted: #DDBFC5;   /* quieter body text on the dark color */
   --radius: 6px;
   --max: 1120px;
   --font-head: "Inter", system-ui, sans-serif;
