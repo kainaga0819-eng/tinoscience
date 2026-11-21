@@ -1,27 +1,31 @@
 /* tino science - site styles
-   color scheme: tino science logo colors: dark blue bars, light blue tints, yellow buttons, red small labels
+   color scheme: tino science logo colors. dark blue from the logo text, pale blue from its
+   background, ring blue, yellow from the electrons and a little red from the nucleus
    everything in :root is a "design token". change a value here and it
    updates on every page. the whole color scheme lives in this block, so
    a new scheme only needs new values here (plus the atom colors at the
    top of atom.js and the theme-color line in each html file) */
 :root {
-  --navy: #0D3773;            /* main dark color (dark blue from the logo text): top bar, hero, footer */
-  --navy-rgb: 13, 55, 115;    /* same color as --navy, written as r, g, b for see-through shadows */
-  --navy-2: #1B4F9C;          /* lighter version of the main dark color, used in gradients */
-  --navy-deep: #082655;       /* darkest strip at the very bottom of the footer */
+  --navy: #214881;            /* main dark color (dark blue from the logo text): top bar, hero, footer */
+  --navy-rgb: 33, 72, 129;    /* same color as --navy, written as r, g, b for see-through shadows */
+  --navy-2: #2D5A9E;          /* lighter version of the main dark color, used in gradients */
+  --navy-deep: #183763;       /* darkest strip at the very bottom of the footer */
   --bg: #FFFFFF;
-  --bg-soft: #F0F6FF;         /* very light tint behind some panels */
+  --bg-soft: #F0F7FD;         /* very light tint behind some panels */
   --surface: #FFFFFF;
-  --border: #D3DFF2;
-  --text: #3C4A62;
-  --heading: #0D3773;
-  --accent: #F6B73C;          /* yellow from the logo electrons: buttons and highlights */
-  --accent-rgb: 246, 183, 60; /* same color as --accent, written as r, g, b for glows */
-  --accent-hover: #FAC75F;    /* button color when the mouse is over it */
-  --accent-text: #C23B31;     /* red from the logo nucleus, for small text on light backgrounds */
+  --border: #D4E2F4;
+  --text: #3D4C66;
+  --heading: #214881;
+  --accent: #F5B536;          /* yellow from the logo electrons: buttons and highlights */
+  --accent-rgb: 245, 181, 54; /* same color as --accent, written as r, g, b for glows */
+  --accent-hover: #F8C55C;    /* button color when the mouse is over it */
+  --accent-text: #4A72B8;     /* ring blue made a bit darker, for small text on light backgrounds */
   --accent-soft: rgba(var(--accent-rgb), 0.14);
-  --on-navy: #EDF3FC;         /* light text on the dark color */
-  --on-navy-muted: #BCD0F0;   /* quieter body text on the dark color */
+  --on-navy: #F0F7FD;         /* light text on the dark color */
+  --on-navy-muted: #C3D5F0;   /* quieter body text on the dark color */
+  --ring: #86A8DF;            /* the blue of the rings in the logo */
+  --ring-rgb: 134, 168, 223;  /* same color as --ring, written as r, g, b for glows */
+  --red: #F4685F;             /* the red of the nucleus in the logo */
   --radius: 6px;
   --max: 1120px;
   --font-head: "Inter", system-ui, sans-serif;
@@ -939,3 +943,17 @@ body { background: #fff; }
 @media (min-width: 961px) {
   .hero-grid { box-sizing: border-box; min-height: calc(100vh - 105px); min-height: calc(100svh - 105px); }
 }
+
+/* logo color scheme only: the home page hero is pale blue with dark blue text,
+   the same way the logo is drawn, instead of a dark block with white text */
+.hero { background: var(--bg-soft); color: var(--text); }
+.hero h1 { color: var(--heading); }
+.hero .eyebrow, .hero-facts dt { color: var(--accent-text); }
+.hero-facts dd { color: var(--heading); }
+.hero-facts div { border-left-color: var(--ring); }
+.hero::before { background: radial-gradient(circle, rgba(var(--ring-rgb), 0.45), rgba(var(--ring-rgb), 0) 70%); }
+.hero::after { background: radial-gradient(circle, rgba(var(--accent-rgb), 0.3), rgba(var(--accent-rgb), 0) 70%); }
+.hero-visual .hint { color: rgba(var(--navy-rgb), 0.5); }
+/* a little red from the nucleus: the line under the current menu tab and the stripe on note boxes */
+.nav-links a[aria-current] { border-bottom-color: var(--red); }
+.callout { border-left-color: var(--red); }
