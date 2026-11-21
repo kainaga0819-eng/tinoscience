@@ -1,19 +1,26 @@
 /* tino science - site styles
    everything in :root is a "design token". change a value here and it
-   updates on every page. to switch the accent from gold to teal, change
-   --accent to #1f8a8a and --accent-text to #176b6b */
+   updates on every page. the whole color scheme lives in this block, so
+   a new scheme only needs new values here (plus the atom colors at the
+   top of atom.js and the theme-color line in each html file) */
 :root {
-  --navy: #0F1B33;
+  --navy: #0F1B33;            /* main dark color: top bar, hero, footer */
+  --navy-rgb: 15, 27, 51;     /* same color as --navy, written as r, g, b for see-through shadows */
   --navy-2: #182847;          /* slighty lighter navy, used in gradients */
+  --navy-deep: #0A1325;       /* darkest strip at the very bottom of the footer */
   --bg: #FFFFFF;
+  --bg-soft: #F8FAFC;         /* very light tint behind some panels */
   --surface: #FFFFFF;
   --border: #DDE1E8;
   --text: #3D4656;
   --heading: #0F1B33;
-  --accent: #C9A227;          /* gold. alternative: teal #1f8a8a */
+  --accent: #C9A227;          /* gold: buttons and highlights */
+  --accent-rgb: 201, 162, 39; /* same color as --accent, written as r, g, b for glows */
+  --accent-hover: #d9b33a;    /* button color when the mouse is over it */
   --accent-text: #8A6E12;     /* darker gold for small text on light backgrounds */
-  --accent-soft: rgba(201, 162, 39, 0.14);
-  --on-navy-muted: #B6BFD1;   /* body text on navy */
+  --accent-soft: rgba(var(--accent-rgb), 0.14);
+  --on-navy: #E8ECF4;         /* light text on navy */
+  --on-navy-muted: #B6BFD1;   /* quieter body text on navy */
   --radius: 6px;
   --max: 1120px;
   --font-head: "Inter", system-ui, sans-serif;
@@ -127,7 +134,7 @@ li { margin-bottom: 0.4em; }
 }
 .nav-links a {
   display: inline-block;
-  color: #E8ECF4;
+  color: var(--on-navy);
   text-decoration: none;
   font-weight: 500;
   font-size: 0.95rem;
@@ -144,7 +151,7 @@ li { margin-bottom: 0.4em; }
   padding: 9px 16px;
   border-radius: 999px;
 }
-.nav-links .nav-cta a:hover { background: #d9b33a; }
+.nav-links .nav-cta a:hover { background: var(--accent-hover); }
 
 .nav-toggle {
   display: none;
@@ -174,7 +181,7 @@ li { margin-bottom: 0.4em; }
 }
 .btn:hover { transform: translateY(-1px); }
 .btn-primary { background: var(--accent); color: var(--navy); }
-.btn-primary:hover { background: #d9b33a; }
+.btn-primary:hover { background: var(--accent-hover); }
 .btn-outline { border-color: var(--navy); color: var(--navy); background: transparent; }
 .btn-outline:hover { background: var(--navy); color: #fff; }
 .on-navy .btn-outline { border-color: rgba(255, 255, 255, 0.5); color: #fff; }
@@ -197,7 +204,7 @@ li { margin-bottom: 0.4em; }
   position: relative;
   overflow: hidden;
   background:
-    radial-gradient(60% 60% at 82% 40%, rgba(201, 162, 39, 0.16) 0%, rgba(201, 162, 39, 0) 70%),
+    radial-gradient(60% 60% at 82% 40%, rgba(var(--accent-rgb), 0.16) 0%, rgba(var(--accent-rgb), 0) 70%),
     linear-gradient(180deg, var(--navy) 0%, var(--navy-2) 100%);
 }
 .hero-grid {
@@ -297,7 +304,7 @@ li { margin-bottom: 0.4em; }
 /* image box. if the image file is missing, a placeholder shows insted */
 .media {
   position: relative;
-  background: linear-gradient(135deg, #1a2a4d, #0F1B33);
+  background: linear-gradient(135deg, var(--navy-2), var(--navy));
   overflow: hidden;
   border-radius: var(--radius);
 }
@@ -315,14 +322,14 @@ li { margin-bottom: 0.4em; }
   content: "";
   position: absolute; inset: 0;
   background-image:
-    radial-gradient(circle at 70% 30%, rgba(201, 162, 39, 0.25), transparent 45%);
+    radial-gradient(circle at 70% 30%, rgba(var(--accent-rgb), 0.25), transparent 45%);
 }
 .team-card .media { border-radius: 0; }
 figure.media { margin: 0; }
 figure.media figcaption {
   position: absolute; left: 0; right: 0; bottom: 0;
   padding: 12px 16px;
-  background: linear-gradient(transparent, rgba(15, 27, 51, 0.8));
+  background: linear-gradient(transparent, rgba(var(--navy-rgb), 0.8));
   color: #fff; font-size: 0.85rem;
 }
 .photo-16x9 { aspect-ratio: 16 / 9; }
@@ -455,7 +462,7 @@ details.faq p { margin: 12px 0 0; }
 .footer h4 { color: #fff; font-size: 0.8rem; letter-spacing: 0.12em; text-transform: uppercase; margin-bottom: 12px; }
 .footer ul { list-style: none; padding: 0; margin: 0; }
 .footer li { margin-bottom: 8px; }
-.footer a { color: #E8ECF4; text-decoration: none; }
+.footer a { color: var(--on-navy); text-decoration: none; }
 .footer a:hover { color: var(--accent); }
 .footer .brand { margin-bottom: 10px; }
 .footer-bottom {
@@ -551,7 +558,7 @@ details.faq p { margin: 12px 0 0; }
   border-radius: 24px;
   overflow: hidden;
   background: var(--navy);
-  box-shadow: 0 24px 48px -24px rgba(15, 27, 51, 0.45);
+  box-shadow: 0 24px 48px -24px rgba(var(--navy-rgb), 0.45);
 }
 .feature-media img { width: 100%; height: 100%; object-fit: cover; }
 /* small light label in the bottom corner of a picture, e.g. "2025–26 team" */
@@ -568,7 +575,7 @@ details.faq p { margin: 12px 0 0; }
   display: flex; flex-direction: column; justify-content: center;
   padding: 40px 48px;
   background:
-    radial-gradient(70% 70% at 85% 15%, rgba(201, 162, 39, 0.28), transparent 60%),
+    radial-gradient(70% 70% at 85% 15%, rgba(var(--accent-rgb), 0.28), transparent 60%),
     linear-gradient(135deg, var(--navy-2), var(--navy));
 }
 .stat-big {
@@ -576,7 +583,7 @@ details.faq p { margin: 12px 0 0; }
   font-size: clamp(4rem, 11vw, 8rem); letter-spacing: -0.03em;
   color: var(--accent);
 }
-.stat-small { margin-top: 16px; max-width: 320px; font-size: 1.1rem; color: #DFE6F5; }
+.stat-small { margin-top: 16px; max-width: 320px; font-size: 1.1rem; color: var(--on-navy); }
 
 .check-list { list-style: none; padding: 0; margin: 0 0 20px; }
 .check-list li { position: relative; padding-left: 26px; margin-bottom: 8px; }
@@ -674,7 +681,7 @@ h1 { font-weight: 800; }
 .btn { border-radius: 4px; padding: 12px 22px; }
 .pill, .chips li { border-radius: 4px; }
 .feature-media { border-radius: 8px; box-shadow: none; }
-.card { box-shadow: 0 1px 2px rgba(15, 27, 51, 0.04); }
+.card { box-shadow: 0 1px 2px rgba(var(--navy-rgb), 0.04); }
 
 /* plain page title on the inner pages, with a rule underneeth */
 .page-hero { background: #fff; padding: 56px 0 0; }
@@ -689,7 +696,7 @@ h1 { font-weight: 800; }
 
 /* footer: darker strip along the bottom */
 .footer { padding-bottom: 0; }
-.footer-bottom { margin: 0 calc(50% - 50vw); padding: 18px calc(50vw - 50%); background: #0A1325; border-top: 0; }
+.footer-bottom { margin: 0 calc(50% - 50vw); padding: 18px calc(50vw - 50%); background: var(--navy-deep); border-top: 0; }
 
 @media (max-width: 720px) {
   .nav-links { background: #fff; border-bottom: 1px solid var(--border); }
@@ -699,7 +706,7 @@ h1 { font-weight: 800; }
 }
 
 /* science olympiad logo panel (homepage) and logo beside the page title */
-.logo-panel { background: #F3F6FB; border: 1px solid var(--border); display: flex; align-items: center; justify-content: center; padding: 48px; }
+.logo-panel { background: var(--bg-soft); border: 1px solid var(--border); display: flex; align-items: center; justify-content: center; padding: 48px; }
 .logo-panel img { width: 100%; height: auto; max-width: 460px; object-fit: contain; }
 .feature-media.logo-panel:hover img { transform: none; }
 .hero-with-logo { display: flex; align-items: center; justify-content: space-between; gap: 48px; }
@@ -708,7 +715,7 @@ h1 { font-weight: 800; }
 .hero-logo { width: 260px; height: 140px; object-fit: contain; object-position: right center; flex: 0 0 auto; }
 
 /* board listing all 23 science olympiad events, grouped by catagory */
-.events-board { border: 1px solid var(--border); border-radius: 8px; padding: 28px 32px; background: #F8FAFC; }
+.events-board { border: 1px solid var(--border); border-radius: 8px; padding: 28px 32px; background: var(--bg-soft); }
 .events-title { font-size: 1.15rem; margin-bottom: 20px; }
 .event-group + .event-group { margin-top: 18px; padding-top: 18px; border-top: 1px solid var(--border); }
 .event-group h5 { margin: 0 0 10px; font-size: 0.75rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent-text); font-family: var(--font-body); }
@@ -745,13 +752,13 @@ h1 { font-weight: 800; }
 .hero::before {
   width: 520px; height: 520px;
   right: 6%; top: 8%;
-  background: radial-gradient(circle, rgba(201, 162, 39, 0.38), rgba(201, 162, 39, 0) 70%);
+  background: radial-gradient(circle, rgba(var(--accent-rgb), 0.38), rgba(var(--accent-rgb), 0) 70%);
   animation: glow-drift-a 16s ease-in-out infinite alternate;
 }
 .hero::after {
   width: 360px; height: 360px;
   right: 26%; top: 38%;
-  background: radial-gradient(circle, rgba(240, 200, 90, 0.26), rgba(240, 200, 90, 0) 70%);
+  background: radial-gradient(circle, rgba(var(--accent-rgb), 0.26), rgba(var(--accent-rgb), 0) 70%);
   animation: glow-drift-b 22s ease-in-out infinite alternate;
 }
 @keyframes glow-drift-a {
