@@ -1,5 +1,5 @@
 /* tino science - site styles
-   color scheme: school colors, maroon version: maroon bars, gold buttons, gray text
+   color scheme: school colors. maroon top bar and hero, gold buttons, gray footer and panels
    everything in :root is a "design token". change a value here and it
    updates on every page. the whole color scheme lives in this block, so
    a new scheme only needs new values here (plus the atom colors at the
@@ -10,7 +10,7 @@
   --navy-2: #8A1E30;          /* lighter version of the main dark color, used in gradients */
   --navy-deep: #4D0D1A;       /* darkest strip at the very bottom of the footer */
   --bg: #FFFFFF;
-  --bg-soft: #F7F7F8;         /* very light tint behind some panels */
+  --bg-soft: #F3F4F5;         /* very light tint behind some panels */
   --surface: #FFFFFF;
   --border: #DCDDDF;
   --text: #4A4D52;
@@ -22,6 +22,9 @@
   --accent-soft: rgba(var(--accent-rgb), 0.14);
   --on-navy: #F6ECEE;         /* light text on the dark color */
   --on-navy-muted: #DDBFC5;   /* quieter body text on the dark color */
+  --gray: #A2AAAD;            /* the gray from the school mascot */
+  --charcoal: #3A3D42;        /* dark gray, used for the footer */
+  --charcoal-deep: #2B2D31;   /* darkest strip at the very bottom of the footer */
   --radius: 6px;
   --max: 1120px;
   --font-head: "Inter", system-ui, sans-serif;
@@ -939,3 +942,16 @@ body { background: #fff; }
 @media (min-width: 961px) {
   .hero-grid { box-sizing: border-box; min-height: calc(100vh - 105px); min-height: calc(100svh - 105px); }
 }
+
+/* school color scheme only: gray from the mascot, so the site is not all maroon.
+   the footer is dark gray with gold headings, page titles sit on a light gray band,
+   and officer circles are gray with a gold ring and maroon initials */
+.footer { background: var(--charcoal); color: #C9CDD0; }
+.footer-bottom { background: var(--charcoal-deep); }
+.footer h4 { color: var(--accent); }
+.footer a { color: #F1F2F3; }
+.footer-label { color: #B5BABD; }
+.page-hero { background: var(--bg-soft); }
+.page-hero .container { border-bottom: 0; }
+.avatar { background: #DDE0E2; color: var(--navy); box-shadow: inset 0 0 0 4px var(--accent); }
+.callout { background: var(--bg-soft); }
