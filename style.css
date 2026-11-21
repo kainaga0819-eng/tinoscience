@@ -902,12 +902,14 @@ body { background: #fff; }
 }
 .officer-cards { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; }
 .officer-cards .officer { width: 230px; max-width: 100%; }
-.officer .bio { font-size: 0.85rem; margin: 12px 0 0; padding-top: 12px; border-top: 1px solid rgba(15, 27, 51, 0.1); }
 .officer-lead .officer { width: 290px; padding: 32px 24px; }
 .officer-lead .avatar { width: 96px; height: 96px; font-size: 1.7rem; }
 .officer-lead h3 { font-size: 1.25rem; }
 .officer-lead .role { font-size: 0.95rem; }
-.officer-lead .bio { font-size: 0.92rem; }
+
+/* current team lists on the scioly and scibowl pages: names in columns, no bullets */
+.roster { list-style: none; padding: 0; margin: 0; columns: 2; column-gap: 24px; }
+.roster li { padding: 6px 0; break-inside: avoid; }
 
 /* footer contact: small label above each email */
 .footer-label { display: block; font-size: 0.75rem; color: var(--on-navy-muted); }
@@ -917,7 +919,6 @@ body { background: #fff; }
 .officer-cards .avatar { width: 170px; height: 170px; max-width: 100%; font-size: 2.8rem; margin-bottom: 16px; }
 .officer-lead .officer { padding: 24px 20px; }
 .officer-lead .avatar { width: 230px; height: 230px; font-size: 3.8rem; }
-.bio-label { font-weight: 600; color: var(--heading); }
 
 /* homepage hero: meeting day, room and advisor in a row under the headline */
 .hero-facts { display: flex; flex-wrap: wrap; gap: 20px 40px; margin: 28px 0 32px; }
