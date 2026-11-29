@@ -296,6 +296,9 @@ table.schedule td:first-child { font-weight: 500; color: var(--heading); white-s
 }
 
 /* contact lists */
+/* the three contact groups on the home page sit side by side; they stack on phones */
+#contact .grid-3 { grid-template-columns: repeat(3, 1fr); gap: 32px 40px; }
+@media (max-width: 720px) { #contact .grid-3 { grid-template-columns: 1fr; } }
 .contact-list { list-style: none; padding: 0; margin: 0; }
 .contact-list li { display: flex; gap: 12px; align-items: flex-start; margin-bottom: 14px; }
 .contact-list svg { width: 18px; height: 18px; flex: 0 0 18px; margin-top: 4px; color: var(--muted); }
