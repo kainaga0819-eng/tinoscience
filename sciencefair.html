@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Science Fair — Tino Science</title>
+  <meta name="description" content="How Cupertino High School students compete at the Synopsys Championship, the Santa Clara Valley's regional science and engineering fair, through Tino Science.">
+  <meta name="theme-color" content="#6B1426">
+  <!-- the small logo shown in the browser tab. favicon.ico in the main folder is a backup for older browsers -->
+  <link rel="icon" type="image/png" href="images/favicon.png">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- navigation (same on every page) -->
+  <header class="nav">
+    <div class="container">
+      <a class="brand" href="index.html"><img src="images/logo-mark.jpg" alt="" width="40" height="40">Tino<span>Science</span></a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="scioly.html">Science Olympiad</a></li>
+        <li><a href="scibowl.html">Science Bowl</a></li>
+        <li><a href="sciencefair.html">Science Fair</a></li>
+        <li><a href="team.html">Officers</a></li>
+        <li><a href="archive.html">Archives</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section class="page-hero">
+      <div class="container hero-with-logo">
+        <div>
+        <h1>Tino Science Fair</h1>
+        <p class="lead">The Synopsys Championship is the Santa Clara Valley's regional science and engineering fair. Tino Science helps CHS students enter it.</p>
+        </div>
+        <!-- seal of the santa clara valley science & engineering fair association, which runs synopsys -->
+        <img class="hero-logo" src="images/scvsefa-logo.png" alt="Santa Clara Valley Science and Engineering Fair Association seal">
+      </div>
+    </section>
+
+    <!-- science fair: what synopsys is, how the club helps, this season's status.
+         the season note below is the thing to update every fall -->
+    <section class="section" id="synopsys">
+      <div class="container">
+        <div class="info-pair">
+          <div class="feature-text">
+            <h3>What is Synopsys?</h3>
+            <p>The Synopsys Championship is the Santa Clara Valley's regional science and engineering fair for middle and high school students. Students present original research projects to judges, and top projects can advance to the state and international level.</p>
+            <p>Projects can cover almost any area of interest, including science, math, engineering and computer science. It is a way to explore something you are curious about in depth and share your work with others.</p>
+          </div>
+          <div class="feature-text">
+            <h3>Competing through Tino Science</h3>
+            <p>Tino Science helps CHS students compete at Synopsys by connecting them with a teacher sponsor and guiding them through the registration and research process.</p>
+            <p>Because of new limits on the number of projects each school can submit, sponsor slots are significantly limited. We cannot guarantee a spot to every student who is interested, this year or next.</p>
+          </div>
+        </div>
+
+        <!-- season status. update this every fall when registration opens -->
+        <div class="prose note">
+          <h3>2026–27 season</h3>
+          <p>Registration for this year's Synopsys Championship is closed. If you are interested in competing, check back here next fall for information on the 2027–28 season.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- where projects can go next, with the state fair logo on the right -->
+    <section class="section" id="advancing">
+      <div class="container">
+        <div class="feature-row">
+          <div class="feature-text">
+            <h3>Advancing</h3>
+            <p>Top projects at Synopsys can be selected to go straight to the Regeneron International Science and Engineering Fair (ISEF). Projects can also qualify for the California Science &amp; Engineering Fair (CSEF), the state fair held by the California Science Center, which gives a second chance to reach ISEF.</p>
+          </div>
+          <!-- the two fairs a project can advance to: isef (international) on top, csef (state) below -->
+          <figure class="feature-media logo-panel logo-stack">
+            <img src="images/isef-logo.png" alt="Regeneron ISEF logo" loading="lazy">
+            <img src="images/csef-logo.png" alt="California Science and Engineering Fair logo" loading="lazy">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- photo, centered. to swap it, replace images/sciencefair-recognition.jpg and update the alt text and caption -->
+    <section class="section" id="photo">
+      <div class="container">
+        <figure class="media photo-centered">
+          <img src="images/sciencefair-recognition.jpg" alt="Cupertino students holding certificates at Cupertino City Hall with city officials" loading="lazy">
+          <figcaption>Cupertino students at the City of Cupertino's annual Synopsys recognition event.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- footer (same on every page): one line -->
+  <footer class="footer">
+    <div class="container">
+      <p>Tino Science · <a href="mailto:tinoscienceclub@gmail.com">tinoscienceclub@gmail.com</a> · <a href="mailto:tinoscienceolympiad@gmail.com">tinoscienceolympiad@gmail.com</a> · <a href="mailto:tinosciencebowl@gmail.com">tinosciencebowl@gmail.com</a> · © <span data-year>2026</span> Tino Science · Cupertino High School</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
