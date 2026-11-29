@@ -34,29 +34,6 @@ for (let i = 0; i < yearSpots.length; i++) {
 
 // (the atom on the home page is just a drawing now so no code for it)
 
-// scroll animations : adds "is-visible" to anything with class "reveal" when
-// you scroll down to it. the actual animation is in style.css
-document.documentElement.classList.add('js');
-const revealItems = document.querySelectorAll('.reveal');
-if ('IntersectionObserver' in window) {
-  const revealObserver = new IntersectionObserver(function (entries) {
-    for (let i = 0; i < entries.length; i++) {
-      if (entries[i].isIntersecting) {
-        entries[i].target.classList.add('is-visible');
-        revealObserver.unobserve(entries[i].target);   // only animate once
-      }
-    }
-  }, { threshold: 0.15, rootMargin: '0px 0px -8% 0px' });
-  for (let i = 0; i < revealItems.length; i++) {
-    revealObserver.observe(revealItems[i]);
-  }
-} else {
-  // old browsers : just show everything
-  for (let i = 0; i < revealItems.length; i++) {
-    revealItems[i].classList.add('is-visible');
-  }
-}
-
 // search : the "search" button in the top bar
 // its basicly cmd+f but for the whole site. it reads the text of every page,
 // shows the lines that have what you typed, and clicking one takes you there.
