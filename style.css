@@ -232,6 +232,7 @@ details.faq p { margin: 12px 0 0; }
 /* current team lists on the scioly and scibowl pages: names in columns, no bullets */
 .roster { list-style: none; padding: 0; margin: 0; columns: 2; column-gap: 24px; }
 .roster li { padding: 4px 0; break-inside: avoid; }
+.team-lists .roster { columns: 1; }  /* team a and team b: one name per line, name then subjects */
 
 /* competition table */
 .table-wrap { overflow-x: auto; }
