@@ -23,7 +23,7 @@
   --on-navy: #E8ECF4;         /* light text on navy */
   --on-navy-muted: #B6BFD1;   /* quieter body text on navy */
   --radius: 0px;              /* no rounded corners */
-  --max: 760px;               /* width of the single text column */
+  --max: 960px;               /* width of the single text column */
   --font-head: "Inter", system-ui, sans-serif;
   --font-body: "Inter", system-ui, sans-serif;
 }
