@@ -286,6 +286,9 @@ li { margin-bottom: 0.4em; }
 .photo-16x9 img { aspect-ratio: 16 / 9; }
 figure.media figcaption, .photo-tag { display: block; margin-top: 8px; font-size: 0.85rem; color: var(--muted); }
 .team-photo { margin-bottom: 40px; }
+/* a photo on its own, narrower than the page and centered */
+.photo-centered { max-width: 640px; margin: 0 auto; }
+.photo-centered figcaption { text-align: center; }
 
 /* numbered steps on the join section */
 .steps { padding-left: 1.2em; margin: 0; }
