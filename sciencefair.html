@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Science Fair — Tino Science</title>
   <meta name="description" content="How Cupertino High School students compete at the Synopsys Championship, the Santa Clara Valley's regional science and engineering fair, through Tino Science.">
-  <meta name="theme-color" content="#0F1B33">
+  <meta name="theme-color" content="#FFFFFF">
   <!-- the small logo shown in the browser tab. favicon.ico in the main folder is a backup for older browsers -->
   <link rel="icon" type="image/png" href="images/favicon.png">
   <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
@@ -16,30 +16,6 @@
 </head>
 <body id="top">
   <a class="skip-link" href="#main">Skip to content</a>
-
-  <!-- top bar (same on every page) -->
-  <div class="topbar">
-    <div class="container">
-      <a class="topbar-school" href="https://chs.fuhsd.org/" target="_blank" rel="noopener">Cupertino High School<span class="topbar-address">, 10100 Finch Ave, Cupertino, CA 95014</span></a>
-      <div class="topbar-links">
-        <button class="topbar-search" type="button" aria-expanded="false" aria-controls="site-search">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-          Search
-        </button>
-        <a href="index.html#contact">Contact us</a>
-      </div>
-    </div>
-  </div>
-
-  <!-- search panel: opens under the top bar when "search" is clicked. script.js fills in the results -->
-  <div class="search-panel" id="site-search" hidden>
-    <div class="container">
-      <label class="search-label" for="search-input">Search this site</label>
-      <input id="search-input" type="search" placeholder="Try &quot;tryouts&quot;, &quot;Room&quot; or &quot;Astronomy&quot;" autocomplete="off">
-      <p class="search-status" aria-live="polite"></p>
-      <ul class="search-results"></ul>
-    </div>
-  </div>
 
   <!-- navigation (same on every page) -->
   <header class="nav">
@@ -55,9 +31,20 @@
         <li><a href="sciencefair.html">Science Fair</a></li>
         <li><a href="team.html">Officers</a></li>
         <li><a href="archive.html">Archives</a></li>
+        <li><button class="search-toggle" type="button" aria-expanded="false" aria-controls="site-search">Search</button></li>
       </ul>
     </div>
   </header>
+
+  <!-- search panel: opens under the menu when "search" is clicked. script.js fills in the results -->
+  <div class="search-panel" id="site-search" hidden>
+    <div class="container">
+      <label class="search-label" for="search-input">Search this site</label>
+      <input id="search-input" type="search" placeholder="Try &quot;tryouts&quot;, &quot;Room&quot; or &quot;Astronomy&quot;" autocomplete="off">
+      <p class="search-status" aria-live="polite"></p>
+      <ul class="search-results"></ul>
+    </div>
+  </div>
 
   <main id="main">
 

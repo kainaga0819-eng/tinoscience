@@ -34,7 +34,7 @@ for (let i = 0; i < yearSpots.length; i++) {
 
 // (the atom on the home page is just a drawing now so no code for it)
 
-// search : the "search" button in the top bar
+// search : the "search" button at the end of the menu
 // its basicly cmd+f but for the whole site. it reads the text of every page,
 // shows the lines that have what you typed, and clicking one takes you there.
 // if you make a new page add it to this list or search wont see it
@@ -83,7 +83,7 @@ if (window.parent !== window && location.hash === '#search-index') {
   window.parent.postMessage({ type: 'tino-search-lines', url: currentFile, lines: collectSearchLines(document) }, '*');
 }
 
-const searchButton = document.querySelector('.topbar-search');
+const searchButton = document.querySelector('.search-toggle');
 const searchPanel = document.querySelector('.search-panel');
 if (searchButton && searchPanel) {
   const searchInput = searchPanel.querySelector('input');
