@@ -17,31 +17,6 @@
 <body id="top">
   <a class="skip-link" href="#main">Skip to content</a>
 
-  <!-- top bar (same on every page) -->
-  <div class="topbar">
-    <div class="container">
-      <a class="topbar-school" href="https://chs.fuhsd.org/" target="_blank" rel="noopener">Cupertino High School<span class="topbar-address">, 10100 Finch Ave, Cupertino, CA 95014</span></a>
-      <div class="topbar-links">
-        <button class="topbar-search" type="button" aria-expanded="false" aria-controls="site-search">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-          Search
-        </button>
-        <a href="index.html#contact">Contact us</a>
-        <a class="topbar-cta" href="index.html#join">Join</a>
-      </div>
-    </div>
-  </div>
-
-  <!-- search panel: opens under the top bar when "search" is clicked. script.js fills in the results -->
-  <div class="search-panel" id="site-search" hidden>
-    <div class="container">
-      <label class="search-label" for="search-input">Search this site</label>
-      <input id="search-input" type="search" placeholder="Try &quot;tryouts&quot;, &quot;Room&quot; or &quot;Astronomy&quot;" autocomplete="off">
-      <p class="search-status" aria-live="polite"></p>
-      <ul class="search-results"></ul>
-    </div>
-  </div>
-
   <!-- navigation (same on every page) -->
   <header class="nav">
     <div class="container">
@@ -53,6 +28,7 @@
         <li><a href="index.html">Home</a></li>
         <li><a href="scioly.html">Science Olympiad</a></li>
         <li><a href="scibowl.html">Science Bowl</a></li>
+        <li><a href="sciencefair.html">Science Fair</a></li>
         <li><a href="team.html">Officers</a></li>
         <li><a href="archive.html">Archives</a></li>
       </ul>
@@ -65,187 +41,60 @@
       <div class="container hero-with-logo">
         <div>
         <h1>Tino Science Olympiad</h1>
-        <p class="lead">A STEM team competition with written tests, lab work and engineering builds.</p>
+        <p class="lead">A team competition with 23 events in science and engineering: written tests, labs and builds.</p>
         </div>
         <img class="hero-logo" src="images/scioly-logo.png" alt="Science Olympiad logo">
       </div>
     </section>
 
-    <!-- science olympiad: how teams prepare, why join, then the 23 event tiles -->
+    <!-- science olympiad: what it is, how teams prepare, summer bootcamp -->
     <section class="section" id="scioly">
       <div class="container">
         <!-- why join + how teams prepare: two plain text columns, side by side -->
         <div class="info-pair">
-          <div class="feature-text reveal">
-            <h3>Why join</h3>
-            <ul class="check-list">
-              <li>Learn science topics not covered in class</li>
-              <li>Practical work: binders, builds and lab procedures</li>
-              <li>Teammates who share your interests</li>
-              <li>Competition experience and awards</li>
-              <li>Improve leadership and collaboration skills</li>
-            </ul>
+          <div class="feature-text">
+            <h3>What it is</h3>
+            <p>Science Olympiad has 23 events across biology, chemistry, physics, astronomy, Earth science and engineering. Each student works on about three events, usually with a partner. Teams compete at invitationals and the regional tournament in March, and can advance to the state and national competitions.</p>
           </div>
-          <div class="feature-text reveal">
+          <div class="feature-text">
             <h3>How teams prepare</h3>
             <p>Partners prepare mostly on their own: studying event material, taking practice tests, running experiments, and building and testing devices. Some events require a tested device, cheat sheet or binder at the tournament.</p>
             <p>Officers guide teams and track deadlines. Each partnership is responsible for its own preparation.</p>
           </div>
         </div>
 
-        <!-- summer bootcamp note, moved here from the home page -->
-        <div class="callout reveal">
-          <p><strong>New to Science Olympiad?</strong> This year SciOly ran summer bootcamp sessions for incoming freshmen and students new to the competition. Attendees got a head start on events, and their attendance and progress counted toward team selection.</p>
+        <!-- summer bootcamp note -->
+        <div class="prose note">
+          <h3>Summer bootcamp</h3>
+          <p>This year SciOly ran summer bootcamp sessions for incoming freshmen and students new to the competition. Attendees got a head start on events, and their attendance and progress counted toward team selection.</p>
         </div>
-
-        <div class="prose events-intro reveal">
-          <h2>Events</h2>
-          <p>There are 23 events across five categories, and each student works on about three. An event can be a written test, a lab or a build. This is the list for the 2027 season. Some events change every year.</p>
-        </div>
-
-        <!-- the 23 events. one tile per event, colored by catagory.
-             this is the 2027 division c list from soinc.org. events change a
-             litle each season, so update the tiles every fall.
-             tile colors: cat-life, cat-earth, cat-phys, cat-tech, cat-inq -->
-        <ul class="event-tiles">
-          <li class="event-tile cat-life reveal">
-            <h3>Anatomy and Physiology</h3>
-            <p class="event-about">The respiratory, digestive and immune systems of the human body</p>
-            <p class="event-meta">Category: Life, Personal &amp; Social Science<br>Format: Study event</p>
-          </li>
-          <li class="event-tile cat-life reveal">
-            <h3>Botany</h3>
-            <p class="event-about">Plant life and the principles of botany</p>
-            <p class="event-meta">Category: Life, Personal &amp; Social Science<br>Format: Study event</p>
-          </li>
-          <li class="event-tile cat-life reveal">
-            <h3>Designer Genes</h3>
-            <p class="event-about">Problems and data in classic, evolutionary and molecular genetics</p>
-            <p class="event-meta">Category: Life, Personal &amp; Social Science<br>Format: Study event</p>
-          </li>
-          <li class="event-tile cat-life reveal">
-            <h3>Disease Detectives</h3>
-            <p class="event-about">Investigating disease, injury and health in populations</p>
-            <p class="event-meta">Category: Life, Personal &amp; Social Science<br>Format: Study event</p>
-          </li>
-          <li class="event-tile cat-life reveal">
-            <h3>Water Quality</h3>
-            <p class="event-about">Understanding marine and estuary environments</p>
-            <p class="event-meta">Category: Life, Personal &amp; Social Science<br>Format: Study event</p>
-          </li>
-          <li class="event-tile cat-earth reveal">
-            <h3>Astronomy</h3>
-            <p class="event-about">Stellar evolution in normal and starburst galaxies</p>
-            <p class="event-meta">Category: Earth and Space Science<br>Format: Study event</p>
-          </li>
-          <li class="event-tile cat-earth reveal">
-            <h3>Dynamic Planet</h3>
-            <p class="event-about">The properties and processes of Earth's fresh waters</p>
-            <p class="event-meta">Category: Earth and Space Science<br>Format: Study event</p>
-          </li>
-          <li class="event-tile cat-earth reveal">
-            <h3>Remote Sensing</h3>
-            <p class="event-about">Using satellite imagery and data to study climate change</p>
-            <p class="event-meta">Category: Earth and Space Science<br>Format: Study event</p>
-          </li>
-          <li class="event-tile cat-earth reveal">
-            <h3>Rocks and Minerals</h3>
-            <p class="event-about">Identifying rocks and minerals and what they reveal about Earth</p>
-            <p class="event-meta">Category: Earth and Space Science<br>Format: Study event</p>
-          </li>
-          <li class="event-tile cat-phys reveal">
-            <h3>Chemistry Lab</h3>
-            <p class="event-about">Lab tasks and questions on kinetics and gases</p>
-            <p class="event-meta">Category: Physical Science &amp; Chemistry<br>Format: Lab event</p>
-          </li>
-          <li class="event-tile cat-phys reveal">
-            <h3>Circuit Lab</h3>
-            <p class="event-about">Practical tasks and questions on electricity and electronics</p>
-            <p class="event-meta">Category: Physical Science &amp; Chemistry<br>Format: Lab event</p>
-          </li>
-          <li class="event-tile cat-phys reveal">
-            <h3>Forensics</h3>
-            <p class="event-about">Running tests on evidence to solve a crime scenario</p>
-            <p class="event-meta">Category: Physical Science &amp; Chemistry<br>Format: Lab event</p>
-          </li>
-          <li class="event-tile cat-phys reveal">
-            <h3>Hovercraft</h3>
-            <p class="event-about">Building a vehicle that floats on air and carries a load down a track</p>
-            <p class="event-meta">Category: Physical Science &amp; Chemistry<br>Format: Build event</p>
-          </li>
-          <li class="event-tile cat-phys reveal">
-            <h3>Protein Modeling</h3>
-            <p class="event-about">A written exam plus a physical protein model built beforehand</p>
-            <p class="event-meta">Category: Physical Science &amp; Chemistry<br>Format: Build + study</p>
-          </li>
-          <li class="event-tile cat-phys reveal">
-            <h3>Thermodynamics</h3>
-            <p class="event-about">Building a device that collects heat, plus a written test</p>
-            <p class="event-meta">Category: Physical Science &amp; Chemistry<br>Format: Build + study</p>
-          </li>
-          <li class="event-tile cat-tech reveal">
-            <h3>Boomilever</h3>
-            <p class="event-about">Building a cantilevered structure that holds the most load for its weight</p>
-            <p class="event-meta">Category: Technology &amp; Engineering<br>Format: Build event</p>
-          </li>
-          <li class="event-tile cat-tech reveal">
-            <h3>Electric Vehicle</h3>
-            <p class="event-about">Building an electric vehicle that travels and stops with precision</p>
-            <p class="event-meta">Category: Technology &amp; Engineering<br>Format: Build event</p>
-          </li>
-          <li class="event-tile cat-tech reveal">
-            <h3>Mission Possible</h3>
-            <p class="event-about">Building a chain reaction device in the style of Rube Goldberg</p>
-            <p class="event-meta">Category: Technology &amp; Engineering<br>Format: Build event</p>
-          </li>
-          <li class="event-tile cat-tech reveal">
-            <h3>Wright Stuff</h3>
-            <p class="event-about">Building an airplane powered by a rubber band for maximum time aloft</p>
-            <p class="event-meta">Category: Technology &amp; Engineering<br>Format: Build event</p>
-          </li>
-          <li class="event-tile cat-inq reveal">
-            <h3>Codebusters</h3>
-            <p class="event-about">Decoding encrypted messages with historical and modern ciphers</p>
-            <p class="event-meta">Category: Inquiry &amp; Nature of Science<br>Format: Study event</p>
-          </li>
-          <li class="event-tile cat-inq reveal">
-            <h3>Engineering CAD</h3>
-            <p class="event-about">Reading engineering drawings and modeling the parts in CAD</p>
-            <p class="event-meta">Category: Inquiry &amp; Nature of Science<br>Format: Computer event</p>
-          </li>
-          <li class="event-tile cat-inq reveal">
-            <h3>Experimental Design</h3>
-            <p class="event-about">Designing, running and reporting an experiment on site</p>
-            <p class="event-meta">Category: Inquiry &amp; Nature of Science<br>Format: Lab event</p>
-          </li>
-          <li class="event-tile cat-inq reveal">
-            <h3>Ping Pong Parachute</h3>
-            <p class="event-about">Building bottle rockets that launch a ping pong ball on a parachute</p>
-            <p class="event-meta">Category: Inquiry &amp; Nature of Science<br>Format: Build event</p>
-          </li>
-        </ul>
       </div>
     </section>
 
-    <!-- current teams. one card per team.
+    <!-- current teams. one block per team.
          to add a member, copy a <li> line inside that team's <ul class="roster"> and put the name in it.
-         to add another team, copy a whole <div class="card"> block and change the title.
+         to add another team, copy a whole <div> block (title plus list) and change the title.
          the names are still needed from the club, so every list says tbd for now -->
     <section class="section" id="roster">
       <div class="container">
-        <div class="section-head reveal">
+        <div class="section-head">
           <span class="eyebrow">2026–27 season</span>
           <h2>Current teams</h2>
           <p>Captains: Jayden Yip and Prisha Jain.</p>
         </div>
-        <div class="grid-2 reveal">
-          <div class="card">
+        <!-- team photo. to swap it, replace images/scioly-team.jpg and update the alt text and caption -->
+        <figure class="media photo-16x9 team-photo">
+          <img src="images/scioly-team.jpg" alt="The Tino Science Olympiad team outdoors, with the front row holding hand-made signs for the seniors" loading="lazy">
+          <figcaption>Tino Science Olympiad, 2025–26</figcaption>
+        </figure>
+        <div class="team-lists">
+          <div>
             <h3>Team 1</h3>
             <ul class="roster">
               <li>TBD</li>
             </ul>
           </div>
-          <div class="card">
+          <div>
             <h3>Team 2</h3>
             <ul class="roster">
               <li>TBD</li>
@@ -258,12 +107,12 @@
     <!-- competitions. to update: edit the table rows below -->
     <section class="section" id="competitions">
       <div class="container">
-        <div class="section-head reveal">
+        <div class="section-head">
           <span class="eyebrow">2026–27 season</span>
           <h2>Competitions</h2>
           <p>Science Olympiad teams must attend every invitational and the March regional. Dates are not finalized and may change.</p>
         </div>
-        <div class="card table-wrap reveal">
+        <div class="table-wrap">
           <table class="schedule">
             <thead>
               <tr><th>When</th><th>Science Olympiad competition</th><th>Format</th></tr>
@@ -283,36 +132,10 @@
 
   </main>
 
-  <!-- footer (same on every page) -->
+  <!-- footer (same on every page): one line -->
   <footer class="footer">
     <div class="container">
-      <div class="footer-grid">
-        <div>
-          <a class="brand" href="index.html">Tino<span>Science</span></a>
-          <p>The science club at Cupertino High School.<br>Home of Tino Science Olympiad and Tino Science Bowl.</p>
-        </div>
-        <div>
-          <h4>Pages</h4>
-          <ul>
-            <li><a href="scioly.html">Science Olympiad</a></li>
-            <li><a href="scibowl.html">Science Bowl</a></li>
-            <li><a href="team.html">Officers</a></li>
-            <li><a href="archive.html">Archives</a></li>
-            <li><a href="index.html#join">Tryouts &amp; joining</a></li>
-          </ul>
-        </div>
-        <div>
-          <h4>Contacts</h4>
-          <ul>
-            <li><span class="footer-label">Science Club</span><a href="mailto:tinoscienceclub@gmail.com">tinoscienceclub@gmail.com</a></li>
-            <li><span class="footer-label">Science Olympiad</span><a href="mailto:tinoscienceolympiad@gmail.com">tinoscienceolympiad@gmail.com</a></li>
-            <li><span class="footer-label">Science Bowl</span><a href="mailto:tinosciencebowl@gmail.com">tinosciencebowl@gmail.com</a></li>
-          </ul>
-        </div>
-      </div>
-      <div class="footer-bottom">
-        <span>© <span data-year>2026</span> Tino Science · Cupertino High School</span>
-      </div>
+      <p>Tino Science · <a href="mailto:tinoscienceclub@gmail.com">tinoscienceclub@gmail.com</a> · <a href="mailto:tinoscienceolympiad@gmail.com">tinoscienceolympiad@gmail.com</a> · <a href="mailto:tinosciencebowl@gmail.com">tinosciencebowl@gmail.com</a> · © <span data-year>2026</span> Tino Science · Cupertino High School</p>
     </div>
   </footer>
 
