@@ -272,6 +272,8 @@ li { margin-bottom: 0.4em; }
 .logo-panel { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 20px; padding: 24px 0; }
 .logo-panel img { width: 100%; height: auto; max-width: 400px; aspect-ratio: auto; object-fit: contain; }
 .logo-panel-white img { max-width: 360px; }
+.logo-stack { gap: 32px; }
+.logo-stack img { max-width: 300px; }
 .logo-panel figcaption { font-size: 0.75rem; line-height: 1.5; color: var(--muted); text-align: center; max-width: 420px; }
 /* section titles that link to a page (homepage team rows) */
 .title-link { color: inherit; text-decoration: none; }
