@@ -252,25 +252,25 @@ table.schedule th {
 }
 table.schedule td:first-child { font-weight: 500; color: var(--heading); white-space: nowrap; }
 
-/* officers page: each .officer-groups is one left-aligned row of role groups.
+/* officers page: each .officer-groups is one centered row of role groups.
    presidents on top, then the four club officers, then the captains and
    research officers, then the advisor. the circle shows initials until a photo
    is added. to change the photo size edit .avatar and .officer-lead .avatar */
-.officer-groups { display: flex; flex-wrap: wrap; gap: 32px 36px; }
+.officer-groups { display: flex; flex-wrap: wrap; justify-content: center; gap: 32px 36px; }
 .officer-groups + .officer-groups { margin-top: 40px; }
 .officer-groups-lead { margin-bottom: 40px; padding-bottom: 40px; border-bottom: 1px solid var(--border); }
 .officer-groups-lead + .officer-groups { margin-top: 0; }
 .officer-group { max-width: 100%; }
 .officer-group-title {
   font-size: 0.72rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase;
-  color: var(--muted); margin: 0 0 14px;
+  color: var(--muted); text-align: center; margin: 0 0 14px;
 }
-.officer-cards { display: flex; flex-wrap: wrap; gap: 20px; }
-.officer { border: 0; padding: 0; width: 116px; max-width: 100%; }
+.officer-cards { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; }
+.officer { border: 0; padding: 0; text-align: center; width: 116px; max-width: 100%; }
 .officer-lead .officer { width: 160px; }
 .avatar {
   width: 116px; height: 116px; max-width: 100%;
-  margin: 0 0 10px;
+  margin: 0 auto 10px;
   border-radius: 50%;
   background: var(--bg-soft);
   border: 1px solid var(--border);
