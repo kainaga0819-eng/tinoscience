@@ -351,6 +351,7 @@ table.schedule th {
   border-bottom-color: var(--heading);
 }
 table.schedule td:first-child { font-weight: 500; color: var(--heading); white-space: nowrap; }
+.table-note { margin: 16px 0 0; font-size: 0.9rem; color: var(--muted); }
 
 /* officers page: role groups in columns, each person as a small circle beside their name.
    the circle shows initials until a photo is added */
