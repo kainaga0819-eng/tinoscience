@@ -256,34 +256,44 @@ table.schedule td:first-child { font-weight: 500; color: var(--heading); white-s
    presidents on top, then the four club officers, then the captains and
    research officers, then the advisor. the circle shows initials until a photo
    is added. to change the photo size edit .avatar and .officer-lead .avatar */
-.officer-groups { display: flex; flex-wrap: wrap; justify-content: center; gap: 32px 36px; }
-.officer-groups + .officer-groups { margin-top: 40px; }
-.officer-groups-lead { margin-bottom: 40px; padding-bottom: 40px; border-bottom: 1px solid var(--border); }
+/* the officers section keeps the old wider page so the five captains and
+   research officers fit on one row */
+#officers .container { --max: 1120px; }
+.officer-groups { display: flex; flex-wrap: wrap; justify-content: center; gap: 40px 48px; }
+.officer-groups + .officer-groups { margin-top: 48px; }
+.officer-groups-lead { margin-bottom: 56px; padding-bottom: 56px; border-bottom: 1px solid var(--border); }
 .officer-groups-lead + .officer-groups { margin-top: 0; }
 .officer-group { max-width: 100%; }
 .officer-group-title {
-  font-size: 0.72rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase;
-  color: var(--muted); text-align: center; margin: 0 0 14px;
+  font-size: 0.75rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase;
+  color: var(--muted); text-align: center; margin: 0 0 20px;
 }
-.officer-cards { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; }
-.officer { border: 0; padding: 0; text-align: center; width: 116px; max-width: 100%; }
-.officer-lead .officer { width: 160px; }
+.officer-cards { display: flex; flex-wrap: wrap; justify-content: center; gap: 24px; }
+.officer { border: 0; padding: 0; text-align: center; width: 180px; max-width: 100%; }
+.officer-lead .officer { width: 260px; }
 .avatar {
-  width: 116px; height: 116px; max-width: 100%;
-  margin: 0 auto 10px;
+  width: 150px; height: 150px; max-width: 100%;
+  margin: 0 auto 14px;
   border-radius: 50%;
   background: var(--bg-soft);
   border: 1px solid var(--border);
   color: var(--navy);
   display: flex; align-items: center; justify-content: center;
-  font-weight: 500; font-size: 1.5rem;
+  font-weight: 600; font-size: 2rem;
   overflow: hidden;
 }
 .avatar img { width: 100%; height: 100%; object-fit: cover; }
-.officer-lead .avatar { width: 160px; height: 160px; font-size: 2rem; }
-.officer h3 { font-size: 0.95rem; margin-bottom: 2px; }
-.officer-lead h3 { font-size: 1rem; }
-.officer .role { font-size: 0.8rem; color: var(--muted); margin: 0; }
+.officer-lead .avatar { width: 200px; height: 200px; font-size: 2.7rem; }
+.officer h3 { font-size: 1rem; margin-bottom: 2px; }
+.officer-lead h3 { font-size: 1.15rem; }
+.officer .role { font-size: 0.85rem; color: var(--muted); margin: 0; }
+@media (max-width: 720px) {
+  .officer-groups { gap: 32px 24px; }
+  .officer-groups + .officer-groups { margin-top: 32px; }
+  .officer-groups-lead { margin-bottom: 40px; padding-bottom: 40px; }
+  .avatar { width: 130px; height: 130px; font-size: 1.8rem; }
+  .officer-lead .avatar { width: 170px; height: 170px; font-size: 2.3rem; }
+}
 
 /* contact lists */
 .contact-list { list-style: none; padding: 0; margin: 0; }
