@@ -268,6 +268,7 @@ li { margin-bottom: 0.4em; }
 .feature-text > :last-child { margin-bottom: 0; }
 .feature-media { margin: 0; }
 .feature-media img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.feature-media figcaption { margin-top: 8px; font-size: 0.85rem; color: var(--muted); }
 /* logo panels: the logo on a plain white background, no box */
 .logo-panel { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 20px; padding: 24px 0; }
 .logo-panel img { width: 100%; height: auto; max-width: 400px; aspect-ratio: auto; object-fit: contain; }
@@ -285,17 +286,6 @@ li { margin-bottom: 0.4em; }
 .photo-16x9 img { aspect-ratio: 16 / 9; }
 figure.media figcaption, .photo-tag { display: block; margin-top: 8px; font-size: 0.85rem; color: var(--muted); }
 .team-photo { margin-bottom: 40px; }
-
-/* plain bulleted lists (like "why join") */
-.check-list { margin: 0 0 16px; padding-left: 1.2em; }
-.check-list li { margin-bottom: 8px; }
-
-/* subject tags on the science bowl page */
-.chips { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 8px; }
-/* an empty <li class="chip-break"> forces the chips after it onto a new row */
-.chips li.chip-break { flex-basis: 100%; height: 0; padding: 0; margin: 0; border: 0; }
-.chips li.chip-break ~ li { margin-top: -8px; } /* keeps the row spacing the same as the gap bewteen chips */
-.chips li { margin: 0; padding: 5px 12px; border: 1px solid var(--border); color: var(--heading); font-weight: 500; font-size: 0.9rem; }
 
 /* numbered steps on the join section */
 .steps { padding-left: 1.2em; margin: 0; }
@@ -315,35 +305,27 @@ details.faq summary::after { content: "+"; color: var(--muted); font-size: 1.3re
 details.faq[open] summary::after { content: "–"; }
 details.faq p { margin: 12px 0 0; }
 
-/* note box with a gold line down the left side */
-.callout { border-left: 3px solid var(--accent); padding: 4px 0 4px 20px; max-width: 760px; }
-.callout p:last-child { margin-bottom: 0; }
-#scioly .callout { margin-bottom: 64px; }
-
 /* long-form text blocks */
 .prose { max-width: 720px; }
 .prose p { font-size: 1.05rem; }
 .prose h2 { margin-top: 0; }
 .events-intro { margin-bottom: 32px; }
 
-/* the 23 event tiles on the science olympiad page: a plain grid, each with a
-   short colored line on top that shows its category. one color per category.
-   to change a color, edit the five lines below */
-.cat-life  { border-top-color: #2F6F68; }   /* life, personal & social science */
-.cat-earth { border-top-color: #14335C; }   /* earth and space science */
-.cat-phys  { border-top-color: #B5412F; }   /* physical science & chemistry */
-.cat-tech  { border-top-color: #57602F; }   /* technology & engineering */
-.cat-inq   { border-top-color: #5B3A6B; }   /* inquiry & nature of science */
-.event-tiles {
-  list-style: none; padding: 0; margin: 0;
-  display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px 48px;
-}
-.event-tile { margin: 0; padding-top: 16px; border-top: 2px solid var(--border); display: flex; flex-direction: column; }
-.event-tile h3 { font-size: 1.05rem; margin-bottom: 6px; }
-.event-about { margin: 0 0 10px; flex: 1; }
-.event-meta { margin: 0; font-size: 0.8rem; line-height: 1.6; color: var(--muted); }
-@media (max-width: 1079px) { .event-tiles { grid-template-columns: repeat(2, 1fr); } }
-@media (max-width: 520px) { .event-tiles { grid-template-columns: 1fr; } }
+/* the 23 science olympiad events, grouped by category: one plain list per group */
+.event-groups { display: grid; grid-template-columns: 1fr 1fr; gap: 40px 48px; }
+.event-group h3 { font-size: 1rem; margin-bottom: 12px; padding-bottom: 8px; border-bottom: 1px solid var(--border); }
+.event-list { list-style: none; padding: 0; margin: 0; }
+.event-list li { margin-bottom: 12px; font-size: 0.95rem; }
+.event-list strong { font-weight: 600; color: var(--heading); }
+.event-format { font-size: 0.8rem; color: var(--muted); margin-left: 6px; }
+@media (max-width: 720px) { .event-groups { grid-template-columns: 1fr; gap: 32px; } }
+
+/* a short note with its own small heading (summer bootcamp, alumni, season status) */
+.note { margin-bottom: 64px; }
+.note:last-child { margin-bottom: 0; }
+.note h3 { margin-bottom: 8px; }
+.note p:last-child { margin-bottom: 0; }
+@media (max-width: 720px) { .note { margin-bottom: 48px; } }
 
 /* current team lists on the scioly and scibowl pages: names in columns, no bullets */
 .roster { list-style: none; padding: 0; margin: 0; columns: 2; column-gap: 24px; }
@@ -370,33 +352,37 @@ table.schedule th {
 }
 table.schedule td:first-child { font-weight: 500; color: var(--heading); white-space: nowrap; }
 
-/* officers page: sorted into role groups, presidents on top and a little bigger */
-.officer-groups { display: flex; flex-wrap: wrap; justify-content: center; gap: 40px 24px; }
-.officer-groups-lead { margin-bottom: 48px; padding-bottom: 48px; border-bottom: 1px solid var(--border); }
-.officer-group { max-width: 100%; }
+/* officers page: role groups in columns, each person as a small circle beside their name.
+   the circle shows initials until a photo is added */
+.officer-groups { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px 48px; }
+.officer-groups-lead { grid-template-columns: 1fr; margin-bottom: 48px; padding-bottom: 48px; border-bottom: 1px solid var(--border); }
 .officer-group-title {
   font-size: 0.75rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase;
-  color: var(--muted); text-align: center; margin: 0 0 16px;
+  color: var(--muted); margin: 0 0 14px;
 }
-.officer-cards { display: flex; flex-wrap: wrap; justify-content: center; gap: 24px; }
-.officer { border: 0; padding: 0; text-align: center; width: 190px; max-width: 100%; }
-.officer-lead .officer { width: 240px; }
+.officer-cards { display: flex; flex-direction: column; gap: 14px; }
+.officer-lead .officer-cards { flex-direction: row; flex-wrap: wrap; gap: 14px 64px; }
+.officer { border: 0; padding: 0; display: flex; align-items: center; gap: 14px; }
 .avatar {
-  width: 120px; height: 120px;
-  margin: 0 auto 14px;
+  width: 48px; height: 48px; flex: 0 0 48px;
   border-radius: 50%;
   background: var(--bg-soft);
   border: 1px solid var(--border);
   color: var(--navy);
   display: flex; align-items: center; justify-content: center;
-  font-weight: 600; font-size: 1.6rem;
+  font-weight: 600; font-size: 0.9rem;
   overflow: hidden;
 }
 .avatar img { width: 100%; height: 100%; object-fit: cover; }
-.officer-lead .avatar { width: 150px; height: 150px; font-size: 2rem; }
-.officer h3 { font-size: 1rem; margin-bottom: 2px; }
+.officer-lead .avatar { width: 64px; height: 64px; flex-basis: 64px; font-size: 1.1rem; }
+.officer h3 { font-size: 1rem; margin: 0; }
 .officer-lead h3 { font-size: 1.1rem; }
 .officer .role { font-size: 0.85rem; color: var(--muted); margin: 0; }
+@media (max-width: 960px) { .officer-groups { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 720px) {
+  .officer-groups { grid-template-columns: 1fr; gap: 32px; }
+  .officer-groups-lead { margin-bottom: 40px; padding-bottom: 40px; }
+}
 
 /* contact lists */
 .contact-list { list-style: none; padding: 0; margin: 0; }
@@ -467,12 +453,10 @@ table.schedule td:first-child { font-weight: 500; color: var(--heading); white-s
   .hero-with-logo { flex-direction: column-reverse; align-items: flex-start; gap: 24px; }
   .hero-logo { width: 180px; height: 97px; object-position: left center; }
   .info-pair { grid-template-columns: 1fr; gap: 32px; margin-bottom: 48px; }
-  #scioly .callout { margin-bottom: 48px; }
   .feature-row { grid-template-columns: 1fr; gap: 24px; }
   .feature-row + .feature-row { margin-top: 48px; padding-top: 48px; }
   .feature-row.flip .feature-text { order: 0; }
   .faq-block { margin-top: 48px; padding-top: 48px; }
-  .officer-groups-lead { margin-bottom: 40px; padding-bottom: 40px; }
 }
 
 @media (max-width: 500px) { .gallery { grid-template-columns: 1fr; } }
