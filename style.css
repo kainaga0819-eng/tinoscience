@@ -312,16 +312,6 @@ details.faq p { margin: 12px 0 0; }
 .prose { max-width: 720px; }
 .prose p { font-size: 1.05rem; }
 .prose h2 { margin-top: 0; }
-.events-intro { margin-bottom: 32px; }
-
-/* the 23 science olympiad events, grouped by category: one plain list per group */
-.event-groups { display: grid; grid-template-columns: 1fr 1fr; gap: 40px 48px; }
-.event-group h3 { font-size: 1rem; margin-bottom: 12px; padding-bottom: 8px; border-bottom: 1px solid var(--border); }
-.event-list { list-style: none; padding: 0; margin: 0; }
-.event-list li { margin-bottom: 12px; font-size: 0.95rem; }
-.event-list strong { font-weight: 600; color: var(--heading); }
-.event-format { font-size: 0.8rem; color: var(--muted); margin-left: 6px; }
-@media (max-width: 720px) { .event-groups { grid-template-columns: 1fr; gap: 32px; } }
 
 /* a short note with its own small heading (summer bootcamp, alumni, season status) */
 .note { margin-bottom: 64px; }
