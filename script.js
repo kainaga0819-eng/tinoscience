@@ -42,6 +42,7 @@ const SEARCH_PAGES = [
   { url: 'index.html', name: 'Home' },
   { url: 'scioly.html', name: 'Science Olympiad' },
   { url: 'scibowl.html', name: 'Science Bowl' },
+  { url: 'sciencefair.html', name: 'Science Fair' },
   { url: 'team.html', name: 'Officers' },
   { url: 'archive.html', name: 'Archives' },
 ];
