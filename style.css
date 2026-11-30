@@ -258,7 +258,7 @@ table.schedule th {
 table.schedule td:first-child { font-weight: 500; color: var(--heading); white-space: nowrap; }
 
 /* officers page: each .officer-groups is one centered row of role groups.
-   the advisor and presidents on top (a thin line between them), then the four club officers, then
+   the advisor and presidents on top (advisor left, presidents right), then the four club officers, then
    the captains and research officers. the circle shows initials until a photo
    is added. to change the photo size edit .avatar and .officer-lead .avatar */
 /* the officers section keeps the old wider page so the five captains and
@@ -276,7 +276,8 @@ table.schedule td:first-child { font-weight: 500; color: var(--heading); white-s
 .officer-cards { display: flex; flex-wrap: wrap; justify-content: center; gap: 24px; }
 .officer { border: 0; padding: 0; text-align: center; width: 180px; max-width: 100%; }
 .officer-lead .officer { width: 260px; }
-.officer-advisor { padding-right: 48px; border-right: 1px solid var(--border); }
+/* top row: advisor on the left, presidents on the right, kept on one line with extra space between */
+.officer-groups-lead { flex-wrap: nowrap; gap: 40px 96px; }
 .avatar {
   width: 150px; height: 150px; max-width: 100%;
   margin: 0 auto 14px;
@@ -296,7 +297,7 @@ table.schedule td:first-child { font-weight: 500; color: var(--heading); white-s
 @media (max-width: 720px) {
   .officer-groups { gap: 32px 24px; }
   .officer-groups + .officer-groups { margin-top: 32px; }
-  .officer-advisor { padding-right: 0; border-right: 0; }
+  .officer-groups-lead { flex-wrap: wrap; gap: 32px 24px; }
   .officer-groups-lead { margin-bottom: 40px; padding-bottom: 40px; }
   .avatar { width: 130px; height: 130px; font-size: 1.8rem; }
   .officer-lead .avatar { width: 170px; height: 170px; font-size: 2.3rem; }
@@ -337,6 +338,7 @@ table.schedule td:first-child { font-weight: 500; color: var(--heading); white-s
 /* responsive */
 @media (max-width: 960px) {
   .footer-grid { grid-template-columns: 1fr 1fr; }
+  .officer-groups-lead { gap: 40px 48px; }
   .hero-grid { grid-template-columns: 1fr; gap: 32px; padding: 48px 0; }
   .hero-visual { max-width: 200px; }
   .gallery { grid-template-columns: repeat(2, 1fr); }
