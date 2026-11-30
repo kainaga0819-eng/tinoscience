@@ -205,6 +205,8 @@ figure.media figcaption, .photo-tag { display: block; margin-top: 8px; font-size
 .steps li { margin-bottom: 12px; padding-left: 4px; }
 .steps li::marker { font-weight: 600; color: var(--heading); }
 .faq-block { margin-top: 64px; padding-top: 64px; border-top: 1px solid var(--border); }
+.faq-block { gap: 0; }
+.faq-block .section-head { margin-bottom: 16px; }  /* keep the questions close to their heading */
 
 /* faq */
 details.faq { border-bottom: 1px solid var(--border); padding: 16px 0; }
