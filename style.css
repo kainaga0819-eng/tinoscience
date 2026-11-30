@@ -23,6 +23,7 @@
   --accent-hover: #F4C462;      /* lighter yellow */
   --accent-text: #284878;       /* logo blue, for small text that needs the accent role */
   --accent-soft: rgba(var(--accent-rgb), 0.14);
+  --band: rgba(var(--navy-rgb), 0.14);  /* medium tint of the main color, behind the page titles */
   --on-navy: #F3F8FE;           /* light text on the logo blue */
   --on-navy-muted: #C4D4EC;     /* quieter text on the logo blue */
   --radius: 0px;              /* no rounded corners */
@@ -124,7 +125,7 @@ li { margin-bottom: 0.4em; }
 .section p a:hover, .steps a:hover, .faq a:hover { text-decoration-thickness: 2px; }
 
 /* homepage intro: plain white, text on the left and the atom drawing on the right */
-.hero { background: var(--bg-soft); border-bottom: 1px solid var(--border); }  /* light full-width band behind the homepage title */
+.hero { background: var(--band); border-bottom: 1px solid var(--border); }  /* light full-width band behind the homepage title */
 .hero-grid { display: grid; grid-template-columns: 1.3fr 0.7fr; align-items: center; gap: 48px; padding: 64px 0; }
 .hero-copy h1 { margin-bottom: 10px; }
 .hero-copy .lead { margin: 0; }
@@ -136,12 +137,13 @@ li { margin-bottom: 0.4em; }
 .hero-facts { display: flex; flex-wrap: wrap; gap: 12px 40px; margin: 28px 0 0; }
 .hero-facts div { margin: 0; }
 .hero-facts dt { font-size: 0.75rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); margin-bottom: 2px; }
+.hero .hero-facts dt { color: var(--text); }  /* the grey labels are too faint on the tinted band */
 .hero-facts dd { margin: 0; font-size: 1rem; font-weight: 500; color: var(--heading); }
 
 /* page title on the inner pages, with a rule underneeth.
    the logo (if there is one) sits on the right, see .hero-with-logo */
 /* light full-width band behind each page title, with the thin line at its bottom edge */
-.page-hero { background: var(--bg-soft); padding: 56px 0 48px; border-bottom: 1px solid var(--border); }
+.page-hero { background: var(--band); padding: 56px 0 48px; border-bottom: 1px solid var(--border); }
 .page-hero h1 { margin-bottom: 0; }
 .page-hero .lead { margin: 14px 0 0; }
 .page-hero + .section { border-top: 0; }
