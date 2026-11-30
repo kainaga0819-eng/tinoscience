@@ -198,7 +198,7 @@ figure.media figcaption, .photo-tag { display: block; margin-top: 8px; font-size
 /* a photo on its own, narrower than the page and centered */
 .photo-centered { max-width: 640px; margin: 0 auto; }
 .photo-centered figcaption { text-align: center; }
-.team-photo.photo-centered { margin: 0 auto 40px; }
+.team-photo.photo-centered { margin: 48px auto 0; }
 
 /* numbered steps on the join section */
 .steps { padding-left: 1.2em; margin: 0; }
