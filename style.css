@@ -257,7 +257,7 @@ table.schedule th {
 table.schedule td:first-child { font-weight: 500; color: var(--heading); white-space: nowrap; }
 
 /* officers page: each .officer-groups is one centered row of role groups.
-   the advisor and presidents on top (advisor left, presidents right), then the four club officers, then
+   the advisor and presidents on top (presidents left, advisor right), then the four club officers, then
    the captains and research officers. the circle shows initials until a photo
    is added. to change the photo size edit .avatar and .officer-lead .avatar */
 /* the officers section keeps the old wider page so the five captains and
@@ -275,7 +275,7 @@ table.schedule td:first-child { font-weight: 500; color: var(--heading); white-s
 .officer-cards { display: flex; flex-wrap: wrap; justify-content: center; gap: 24px; }
 .officer { border: 0; padding: 0; text-align: center; width: 180px; max-width: 100%; }
 .officer-lead .officer { width: 260px; }
-/* top row: advisor on the left, presidents on the right, kept on one line with extra space between */
+/* top row: presidents on the left, advisor on the right, kept on one line with extra space between */
 .officer-groups-lead { flex-wrap: nowrap; gap: 40px 96px; }
 .avatar {
   width: 150px; height: 150px; max-width: 100%;
