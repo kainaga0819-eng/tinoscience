@@ -262,7 +262,7 @@ table.schedule td:first-child { font-weight: 500; color: var(--heading); white-s
 #officers .container { --max: 1120px; }
 .officer-groups { display: flex; flex-wrap: wrap; justify-content: center; gap: 40px 48px; }
 .officer-groups + .officer-groups { margin-top: 48px; }
-.officer-groups-lead { margin-bottom: 56px; padding-bottom: 56px; border-bottom: 1px solid var(--border); }
+.officer-groups-lead { margin-bottom: 56px; }
 .officer-groups-lead + .officer-groups { margin-top: 0; }
 .officer-group { max-width: 100%; }
 .officer-group-title {
@@ -294,7 +294,7 @@ table.schedule td:first-child { font-weight: 500; color: var(--heading); white-s
   .officer-groups { gap: 32px 24px; }
   .officer-groups + .officer-groups { margin-top: 32px; }
   .officer-groups-lead { flex-wrap: wrap; gap: 32px 24px; }
-  .officer-groups-lead { margin-bottom: 40px; padding-bottom: 40px; }
+  .officer-groups-lead { margin-bottom: 40px; }
   .avatar { width: 130px; height: 130px; font-size: 1.8rem; }
   .officer-lead .avatar { width: 170px; height: 170px; font-size: 2.3rem; }
 }
