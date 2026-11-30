@@ -254,16 +254,16 @@ table.schedule th {
 table.schedule td:first-child { font-weight: 500; color: var(--heading); white-space: nowrap; }
 
 /* officers page: each .officer-groups is one centered row of role groups.
-   presidents on top, then the four club officers, then the captains and
-   research officers, then the advisor. the circle shows initials until a photo
+   the advisor on top, then the presidents, then the four club officers, then
+   the captains and research officers. the circle shows initials until a photo
    is added. to change the photo size edit .avatar and .officer-lead .avatar */
 /* the officers section keeps the old wider page so the five captains and
    research officers fit on one row */
 #officers .container { --max: 1120px; }
 .officer-groups { display: flex; flex-wrap: wrap; justify-content: center; gap: 40px 48px; }
 .officer-groups + .officer-groups { margin-top: 48px; }
-.officer-groups-lead { margin-bottom: 56px; padding-bottom: 56px; border-bottom: 1px solid var(--border); }
-.officer-groups-lead + .officer-groups { margin-top: 0; }
+.officer-groups-advisor, .officer-groups-lead { margin-bottom: 56px; padding-bottom: 56px; border-bottom: 1px solid var(--border); }
+.officer-groups-advisor + .officer-groups, .officer-groups-lead + .officer-groups { margin-top: 0; }
 .officer-group { max-width: 100%; }
 .officer-group-title {
   font-size: 0.75rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase;
@@ -291,7 +291,7 @@ table.schedule td:first-child { font-weight: 500; color: var(--heading); white-s
 @media (max-width: 720px) {
   .officer-groups { gap: 32px 24px; }
   .officer-groups + .officer-groups { margin-top: 32px; }
-  .officer-groups-lead { margin-bottom: 40px; padding-bottom: 40px; }
+  .officer-groups-advisor, .officer-groups-lead { margin-bottom: 40px; padding-bottom: 40px; }
   .avatar { width: 130px; height: 130px; font-size: 1.8rem; }
   .officer-lead .avatar { width: 170px; height: 170px; font-size: 2.3rem; }
 }
