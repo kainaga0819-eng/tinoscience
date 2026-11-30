@@ -124,7 +124,7 @@ li { margin-bottom: 0.4em; }
 .section p a:hover, .steps a:hover, .faq a:hover { text-decoration-thickness: 2px; }
 
 /* homepage intro: plain white, text on the left and the atom drawing on the right */
-.hero { background: var(--bg); border-bottom: 1px solid var(--border); }
+.hero { background: var(--bg-soft); border-bottom: 1px solid var(--border); }  /* light full-width band behind the homepage title */
 .hero-grid { display: grid; grid-template-columns: 1.3fr 0.7fr; align-items: center; gap: 48px; padding: 64px 0; }
 .hero-copy h1 { margin-bottom: 10px; }
 .hero-copy .lead { margin: 0; }
@@ -140,8 +140,8 @@ li { margin-bottom: 0.4em; }
 
 /* page title on the inner pages, with a rule underneeth.
    the logo (if there is one) sits on the right, see .hero-with-logo */
-.page-hero { background: #fff; padding: 56px 0 0; }
-.page-hero .container { padding-bottom: 40px; border-bottom: 1px solid var(--border); }
+/* light full-width band behind each page title, with the thin line at its bottom edge */
+.page-hero { background: var(--bg-soft); padding: 56px 0 48px; border-bottom: 1px solid var(--border); }
 .page-hero h1 { margin-bottom: 0; }
 .page-hero .lead { margin: 14px 0 0; }
 .page-hero + .section { border-top: 0; }
@@ -149,6 +149,8 @@ li { margin-bottom: 0.4em; }
 /* both page logos sit in the same 240 x 130 box, so the two page headers
    take up the same space. "contain" shrinks each logo to fit without stretching */
 .hero-logo { width: 170px; height: 92px; object-fit: contain; object-position: right center; flex: 0 0 auto; }
+/* logos that come with a white square (the science fair seal) get a small white rounded card so the square doesn't look cut out on the tint */
+.hero-logo.on-card { width: 92px; height: 92px; padding: 6px; background: var(--bg); border: 1px solid var(--border); border-radius: 10px; object-position: center; }
 
 /* grids */
 /* everything stacks in one column. the only side-by-side lists are the team rosters */
@@ -365,6 +367,7 @@ table.schedule td:first-child { font-weight: 500; color: var(--heading); white-s
   .page-hero { padding-top: 40px; }
   .hero-with-logo { flex-direction: column-reverse; align-items: flex-start; gap: 24px; }
   .hero-logo { width: 150px; height: 81px; object-position: left center; }
+  .hero-logo.on-card { width: 81px; height: 81px; }
   .info-pair { margin-bottom: 48px; }
   .feature-row { grid-template-columns: 1fr; gap: 24px; }
   .feature-row + .feature-row { margin-top: 48px; padding-top: 48px; }
