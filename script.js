@@ -7,8 +7,10 @@
 const MEETINGS_CSV_URL = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vTyoOklGK0VzjOTQuVV7lbpvJhFLn9yobiJCXmnJeRiVyANXFLDC8ik9jDGoX_FTZbflEFUz15zhzla/pub?gid=0&single=true&output=csv';
 
 // the sheet writes dates like "9/1" with no year. august to december count as
-// FALL_YEAR, january to july as the year after. change this every school year
-const FALL_YEAR = 2026;
+// FALL_YEAR, january to july as the year after. FALL_YEAR is the year the current
+// school year started: this year from august on, last year before august
+const NOW = new Date();
+const FALL_YEAR = NOW.getMonth() >= 7 ? NOW.getFullYear() : NOW.getFullYear() - 1;   // getMonth() is 0-based, so 7 = august
 
 // phone menu : the hamburger button opens and closes the links
 const navToggle = document.querySelector('.nav-toggle');
