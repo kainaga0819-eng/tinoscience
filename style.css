@@ -267,6 +267,7 @@ table.schedule th {
   border-bottom-color: var(--heading);
 }
 table.schedule td:first-child { font-weight: 500; color: var(--heading); white-space: nowrap; }
+table.schedule td.schedule-message { font-weight: 400; color: var(--muted); white-space: normal; }  /* loading, empty and error notes */
 
 /* officers page: each .officer-groups is one centered row of role groups.
    the advisor and presidents on top (presidents left, advisor right), then the four club officers, then

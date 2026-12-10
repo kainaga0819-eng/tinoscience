@@ -141,14 +141,15 @@
           <span class="eyebrow">2026–27</span>
           <h2>Upcoming meetings</h2>
         </div>
+        <!-- this table is filled in by script.js from the club's google sheet (see MEETINGS_CSV_URL at the top of script.js).
+             to change the meetings, edit the sheet, not this file -->
         <div class="table-wrap">
           <table class="schedule">
             <thead>
-              <tr><th>Date</th><th>Time</th><th>Room</th><th>Topic</th><th>For</th><th>Led by</th></tr>
+              <tr><th>Date</th><th>Time</th><th>Location</th><th>Topic</th><th>Led by</th></tr>
             </thead>
-            <tbody>
-              <tr><td>Dec 1</td><td>Lunch</td><td>7103</td><td>Personalized feedback session</td><td>Synopsys</td><td>Research Competition Officers</td></tr>
-              <tr><td>Dec 8</td><td>Lunch</td><td>7103</td><td>Guest speaker</td><td>Club-wide</td><td>Vice president</td></tr>
+            <tbody id="meetings-body">
+              <tr><td colspan="5" class="schedule-message">Loading meetings…</td></tr>
             </tbody>
           </table>
         </div>
