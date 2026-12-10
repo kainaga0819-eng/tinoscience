@@ -1,27 +1,29 @@
 /* tino science - site styles
+   color scheme: cupertino high school colors. maroon for headings and links,
+   gold for link underlines, grays for text and lines
    plain and minimal on purpose: white pages, thin rules between sections,
    no shadows or gradients. everything in :root is a "design token". change a
    value here and it updates on every page. the whole color scheme lives in
    this block, so a new scheme only needs new values here */
 :root {
-  --navy: #0F1B33;            /* main dark color: headings and the logo text */
-  --navy-rgb: 15, 27, 51;     /* same color as --navy, written as r, g, b */
-  --navy-2: #182847;          /* slighty lighter navy (not used now, kept for other schemes) */
-  --navy-deep: #0A1325;       /* darkest navy (not used much now, kept for other schemes) */
+  --navy: #6B1426;              /* main color (maroon): headings, links and the logo text */
+  --navy-rgb: 107, 20, 38;      /* same color as --navy, written as r, g, b */
+  --navy-2: #8A1E30;            /* lighter maroon (not used now, kept for later) */
+  --navy-deep: #4D0D1A;         /* darker maroon (not used now, kept for later) */
   --bg: #FFFFFF;
-  --bg-soft: #F8FAFC;         /* very light tint, used for the officer initials circles */
+  --bg-soft: #F3F4F5;           /* very light gray, used for the officer initials circles */
   --surface: #FFFFFF;
-  --border: #DDE1E8;
-  --text: #3D4656;
-  --muted: #6B7483;           /* small labels and captions */
-  --heading: #0F1B33;
-  --accent: #C9A227;          /* gold: the join button, link underlines, small highlights */
-  --accent-rgb: 201, 162, 39;
-  --accent-hover: #d9b33a;    /* join button color when the mouse is over it */
-  --accent-text: #8A6E12;     /* darker gold for small text on light backgrounds */
+  --border: #DCDDDF;
+  --text: #2E3034;
+  --muted: #686C72;             /* gray for small labels and captions */
+  --heading: #6B1426;
+  --accent: #FDB927;            /* gold: link underlines and small highlights (too light for text) */
+  --accent-rgb: 253, 185, 39;
+  --accent-hover: #FFC94F;      /* lighter gold */
+  --accent-text: #6B1426;       /* maroon, for small text that needs the accent role */
   --accent-soft: rgba(var(--accent-rgb), 0.14);
-  --on-navy: #E8ECF4;         /* light text on navy */
-  --on-navy-muted: #B6BFD1;   /* quieter body text on navy */
+  --on-navy: #F6ECEE;           /* light text on maroon */
+  --on-navy-muted: #DDBFC5;     /* quieter text on maroon */
   --radius: 0px;              /* no rounded corners */
   --max: 960px;               /* width of the single text column */
   --font-head: "Inter", system-ui, sans-serif;
