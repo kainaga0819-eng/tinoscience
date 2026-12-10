@@ -22,6 +22,7 @@
   --accent-hover: #FFC94F;      /* lighter gold */
   --accent-text: #6B1426;       /* maroon, for small text that needs the accent role */
   --accent-soft: rgba(var(--accent-rgb), 0.14);
+  --band: rgba(var(--navy-rgb), 0.14);  /* medium tint of the main color, behind the page titles */
   --on-navy: #F6ECEE;           /* light text on maroon */
   --on-navy-muted: #DDBFC5;     /* quieter text on maroon */
   --radius: 0px;              /* no rounded corners */
@@ -99,22 +100,23 @@ li { margin-bottom: 0.4em; }
 }
 .skip-link:focus { left: 8px; }
 
-/* menu bar: one small plain row. little logo and name on the left, text links on
-   the right. the current page is shown in bold with an underline, nothing else */
-.nav { background: var(--bg); border-bottom: 1px solid var(--border); position: relative; z-index: 50; }
+/* menu bar: one small row on the main color. little logo and name on the left,
+   light text links on the right. the current page gets an accent underline */
+.nav { background: var(--navy); position: relative; z-index: 50; }
 .nav .container { display: flex; align-items: center; justify-content: space-between; min-height: 46px; gap: 16px; }
 .brand {
   font-family: var(--font-head); font-weight: 600; font-size: 0.95rem;
   color: var(--heading); text-decoration: none;
   display: flex; align-items: center; gap: 8px;
 }
+.nav .brand { color: var(--on-navy); }
 .nav .brand img { width: 22px; height: 22px; border-radius: 50%; }
 .nav-links { display: flex; align-items: center; gap: 16px; list-style: none; margin: 0; padding: 0; }
 .nav-links li { margin: 0; }
-.nav-links a { color: var(--text); text-decoration: none; font-size: 0.85rem; white-space: nowrap; }
-.nav-links a:hover { color: var(--heading); text-decoration: underline; text-underline-offset: 4px; }
-.nav-links a[aria-current] { color: var(--heading); font-weight: 600; text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1px; }
-.nav-toggle { display: none; background: none; border: 1px solid var(--border); color: var(--heading); padding: 4px 6px; cursor: pointer; }
+.nav-links a { color: var(--on-navy-muted); text-decoration: none; font-size: 0.85rem; white-space: nowrap; }
+.nav-links a:hover { color: var(--on-navy); text-decoration: underline; text-decoration-color: var(--accent); text-underline-offset: 4px; }
+.nav-links a[aria-current] { color: var(--on-navy); font-weight: 600; text-decoration: underline; text-decoration-color: var(--accent); text-underline-offset: 5px; text-decoration-thickness: 2px; }
+.nav-toggle { display: none; background: none; border: 1px solid var(--on-navy-muted); color: var(--on-navy); padding: 4px 6px; cursor: pointer; }
 .nav-toggle svg { display: block; width: 18px; height: 18px; }
 
 /* links in running text: thin gold underline */
@@ -122,7 +124,7 @@ li { margin-bottom: 0.4em; }
 .section p a:hover, .steps a:hover, .faq a:hover { text-decoration-thickness: 2px; }
 
 /* homepage intro: plain white, text on the left and the atom drawing on the right */
-.hero { background: var(--bg); border-bottom: 1px solid var(--border); }
+.hero { background: var(--band); border-bottom: 1px solid var(--border); }  /* light full-width band behind the homepage title */
 .hero-grid { display: grid; grid-template-columns: 1.3fr 0.7fr; align-items: center; gap: 48px; padding: 64px 0; }
 .hero-copy h1 { margin-bottom: 10px; }
 .hero-copy .lead { margin: 0; }
@@ -134,12 +136,13 @@ li { margin-bottom: 0.4em; }
 .hero-facts { display: flex; flex-wrap: wrap; gap: 12px 40px; margin: 28px 0 0; }
 .hero-facts div { margin: 0; }
 .hero-facts dt { font-size: 0.75rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); margin-bottom: 2px; }
+.hero .hero-facts dt { color: var(--text); }  /* the grey labels are too faint on the tinted band */
 .hero-facts dd { margin: 0; font-size: 1rem; font-weight: 500; color: var(--heading); }
 
 /* page title on the inner pages, with a rule underneeth.
    the logo (if there is one) sits on the right, see .hero-with-logo */
-.page-hero { background: #fff; padding: 56px 0 0; }
-.page-hero .container { padding-bottom: 40px; border-bottom: 1px solid var(--border); }
+/* light full-width band behind each page title, with the thin line at its bottom edge */
+.page-hero { background: var(--band); padding: 56px 0 48px; border-bottom: 1px solid var(--border); }
 .page-hero h1 { margin-bottom: 0; }
 .page-hero .lead { margin: 14px 0 0; }
 .page-hero + .section { border-top: 0; }
@@ -322,14 +325,23 @@ table.schedule td:first-child { font-weight: 500; color: var(--heading); white-s
 .gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
 .gallery .media img { aspect-ratio: 4 / 3; }
 
-/* footer: one short line of small text under a thin rule */
-.footer { background: var(--bg); color: var(--muted); border-top: 1px solid var(--border); padding: 24px 0 32px; font-size: 0.8rem; }
+/* footer: main color background, light text. blurb, page links and contacts in
+   three short columns, then the copyright line. accent underline on hover */
+.footer { background: var(--navy); color: var(--on-navy-muted); padding: 32px 0 0; font-size: 0.85rem; }
+.footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1.2fr; gap: 32px; padding-bottom: 24px; }
 .footer p { margin: 0; }
-.footer a { color: var(--text); text-decoration: none; }
-.footer a:hover { color: var(--heading); text-decoration: underline; }
+.footer h4 { color: var(--on-navy); font-size: 0.75rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; margin: 0 0 10px; }
+.footer ul { list-style: none; padding: 0; margin: 0; }
+.footer li { margin-bottom: 6px; }
+.footer a { color: var(--on-navy); text-decoration: none; }
+.footer a:hover, .footer a:focus-visible { text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 2px; text-underline-offset: 4px; }
+.footer .brand { color: var(--on-navy); margin-bottom: 8px; }
+.footer-label { display: block; font-size: 0.75rem; color: var(--on-navy-muted); }
+.footer-bottom { border-top: 1px solid var(--navy-2); padding: 14px 0 20px; font-size: 0.78rem; }
 
 /* responsive */
 @media (max-width: 960px) {
+  .footer-grid { grid-template-columns: 1fr 1fr; }
   .officer-groups-lead { gap: 40px 48px; }
   .hero-grid { grid-template-columns: 1fr; gap: 32px; padding: 48px 0; }
   .hero-visual { max-width: 200px; }
@@ -344,12 +356,12 @@ table.schedule td:first-child { font-weight: 500; color: var(--heading); white-s
     display: none;
     position: absolute; left: 0; right: 0; top: 100%;
     flex-direction: column; align-items: stretch;
-    background: #fff;
+    background: var(--navy);
     padding: 4px 16px 12px;
-    border-bottom: 1px solid var(--border);
   }
   .nav-links.open { display: flex; }
   .nav-links a { display: block; padding: 10px 0; font-size: 0.95rem; }
+  .footer-grid { grid-template-columns: 1fr; gap: 20px; }
 
   /* the atom drawing is hidden on phones to keep the page short */
   .hero-visual { display: none; }
