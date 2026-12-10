@@ -154,7 +154,11 @@ li { margin-bottom: 0.4em; }
 /* grids */
 /* everything stacks in one column. the only side-by-side lists are the team rosters */
 .grid-2, .grid-3 { display: grid; grid-template-columns: 1fr; gap: 32px; }
-.team-lists { display: grid; grid-template-columns: 1fr 1fr; gap: 24px 48px; }
+/* team rosters: each team is its own block (thin rule on top, small heading, names in a grid).
+   two teams side by side on desktop, stacked on phones */
+.team-lists { display: grid; grid-template-columns: 1fr 1fr; gap: 40px 48px; }
+.team-block { border-top: 1px solid var(--border); padding-top: 16px; }
+.team-block .team-name { font-size: 0.85rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--heading); margin: 0 0 14px; }
 
 /* "cards" are just blocks with a thin line on top, no box around them */
 .card { border-top: 1px solid var(--border); padding-top: 20px; }
@@ -238,7 +242,10 @@ details.faq p { margin: 12px 0 0; }
 /* current team lists on the scioly and scibowl pages: names in columns, no bullets */
 .roster { list-style: none; padding: 0; margin: 0; columns: 2; column-gap: 24px; }
 .roster li { padding: 4px 0; break-inside: avoid; }
-.team-lists .roster { columns: 1; }  /* team a and team b: one name per line, name then subjects */
+.team-lists .roster { columns: auto; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px 16px; }
+.team-lists .roster li { padding: 0; }
+.team-lists .roster-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px 16px; }  /* science bowl: name with subjects under it */
+.roster-sub { display: block; font-size: 0.8rem; color: var(--muted); }
 
 /* competition table */
 .table-wrap { overflow-x: auto; }
@@ -374,6 +381,7 @@ table.schedule td:first-child { font-weight: 500; color: var(--heading); white-s
   .feature-row + .feature-row { margin-top: 48px; padding-top: 48px; }
   .feature-row.flip .feature-text { order: 0; }
   .faq-block { margin-top: 48px; padding-top: 48px; }
+  .team-lists { grid-template-columns: 1fr; gap: 32px; }
 }
 
 @media (max-width: 500px) { .gallery { grid-template-columns: 1fr; } }
