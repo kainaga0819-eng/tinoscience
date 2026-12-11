@@ -45,7 +45,9 @@ for (let i = 0; i < yearSpots.length; i++) {
 }
 
 
-// meetings : load the sheet, keep meetings from today on, and fill the table
+// meetings : load the sheet, keep meetings from today through the next
+// WEEKS_AHEAD weeks, and fill the table
+const WEEKS_AHEAD = 3;
 const meetingsBody = document.getElementById('meetings-body');
 if (meetingsBody) {
   loadMeetings();
@@ -106,13 +108,15 @@ function pickUpcoming(rows) {
 
   const today = new Date();
   today.setHours(0, 0, 0, 0);
+  const lastDay = new Date(today);
+  lastDay.setDate(lastDay.getDate() + WEEKS_AHEAD * 7);
 
   const meetings = [];
   for (let r = 1; r < rows.length; r++) {
     const cells = rows[r];
     const get = function (i) { return i === -1 ? '' : (cells[i] || '').trim(); };
     const date = parseSheetDate(get(col.date));
-    if (!date || date < today) continue;   // skips empty, "-", bad and past dates
+    if (!date || date < today || date > lastDay) continue;   // skips empty, "-", bad, past and far off dates
     meetings.push({
       date: date,
       time: get(col.time),
@@ -142,7 +146,7 @@ const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', '
 
 function showMeetings(meetings) {
   if (meetings.length === 0) {
-    showMessage('No upcoming meetings right now. Check back soon!');
+    showMessage('No upcoming meetings in the next few weeks. Check back soon!');
     return;
   }
   meetingsBody.textContent = '';
