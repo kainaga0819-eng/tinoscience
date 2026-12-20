@@ -523,3 +523,16 @@ li:has(> a[href="archive.html"]) { display: none; }
 @media (max-width: 720px) {
   .home-hero-grid { grid-template-columns: 1fr; padding: 40px 0; }
 }
+
+/* bigger atom, with the mailing list button centered under it */
+.home-hero-grid { grid-template-columns: 1fr 300px; }
+.home-hero .hero-visual { max-width: 300px; }
+.home-hero-side { display: flex; flex-direction: column; align-items: center; }
+.home-hero-side .home-buttons { justify-content: center; margin-top: 8px; }
+@media (max-width: 720px) {
+  .home-hero-grid { grid-template-columns: 1fr; }
+  .home-hero-side { align-items: flex-start; }
+}
+
+.home-hero-grid { grid-template-columns: 1fr 300px; }
+.home-hero .hero-visual { max-width: 300px; }
