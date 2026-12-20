@@ -12,7 +12,6 @@
 
 
 -->
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -29,7 +28,8 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
-<body id="top">
+<!-- class="home" turns on the homepage styles at the bottom of style.css -->
+<body id="top" class="home">
   <a class="skip-link" href="#main">Skip to content</a>
 
   <!-- navigation (same on every page) -->
@@ -52,89 +52,67 @@
 
   <main id="main">
 
-    <!-- hero -->
-    <section class="hero">
-      <div class="container">
-        <div class="hero-grid">
-          <div class="hero-copy">
-            <h1>Tino Science</h1>
-            <p class="lead">The Tino Science Club @ CHS, home of our SciOly &amp; SciBowl</p>
-            <!-- meeting info: day, room and advisor. edit the three values below -->
-            <dl class="hero-facts">
-              <div><dt>Meetings</dt><dd>Tuesdays at lunch</dd></div>
-              <div><dt>Room</dt><dd>7103</dd></div>
-              <div><dt>Advisor</dt><dd>Daniel Stavis</dd></div>
-            </dl>
-          </div>
-
-          <!-- atom pictuer. a still drawing (svg) in the style of the club logo:
-               three thick blue rings, a red center and three yellow electrons.
-               colors: rings #8fb1e3, center #f4665c, electrons #f6b73c -->
-          <div class="hero-visual" aria-hidden="true">
-            <svg class="atom-flat" viewBox="0 0 200 200">
-              <!-- the three rings -->
-              <g fill="none" stroke="#8FB1E3" stroke-width="5">
-                <ellipse cx="100" cy="100" rx="78" ry="28" transform="rotate(9 100 100)"/>
-                <ellipse cx="100" cy="100" rx="78" ry="28" transform="rotate(55 100 100)"/>
-                <ellipse cx="100" cy="100" rx="78" ry="28" transform="rotate(-52 100 100)"/>
-              </g>
-              <!-- small "motion" dashes around the rings, like the logo -->
-              <g fill="none" stroke="#8FB1E3" stroke-width="2.5" stroke-linecap="round">
-                <path d="M16 78 q-4 9 -1 19"/>
-                <path d="M184 122 q4 -9 1 -19"/>
-                <path d="M62 22 q7 -5 15 -4"/>
-                <path d="M138 178 q-7 5 -15 4"/>
-                <path d="M150 30 q6 5 8 12"/>
-                <path d="M50 170 q-6 -5 -8 -12"/>
-              </g>
-              <!-- red center with a small shine -->
-              <circle cx="100" cy="100" r="15" fill="#F4665C"/>
-              <path d="M92 97 a9 9 0 0 1 8 -6" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" opacity="0.85"/>
-              <!-- three yellow electrons, one sitting on each ring -->
-              <g fill="#F6B73C">
-                <g transform="rotate(9 100 100)"><circle cx="173.3" cy="90.4" r="7"/></g>
-                <g transform="rotate(55 100 100)"><circle cx="26.7" cy="90.4" r="7"/></g>
-                <g transform="rotate(-52 100 100)"><circle cx="93.2" cy="72.1" r="6"/></g>
-              </g>
-            </svg>
+    <!-- hero: maroon band with the club name, meeting info, two buttons and a club photo.
+         to swap the photo, change the src below (and the alt text) -->
+    <section class="home-hero">
+      <div class="container home-hero-grid">
+        <div>
+          <h1>Tino Science</h1>
+          <p class="lead">The Science Club at Cupertino High School, home of our Science Olympiad and Science Bowl teams.</p>
+          <!-- meeting info: day, room and advisor. edit the three values below -->
+          <dl class="hero-facts">
+            <div><dt>Meetings</dt><dd>Tuesdays at lunch</dd></div>
+            <div><dt>Room</dt><dd>7103</dd></div>
+            <div><dt>Advisor</dt><dd>Daniel Stavis</dd></div>
+          </dl>
+          <div class="home-buttons">
+            <a class="btn btn-gold" href="https://docs.google.com/forms/d/e/1FAIpQLSc05ne2uQ0Q5u1q0p9B20Q7kjF6CJsVdH43y1VCKbVozCAQ2Q/viewform" target="_blank" rel="noopener">Join the mailing list</a>
+            <a class="btn btn-outline" href="#join">How to join</a>
           </div>
         </div>
+        <figure class="home-hero-photo">
+          <img src="images/archive/scibowl-2025-26-1.jpg" alt="Tino Science Bowl members posing under a tree at Stanford">
+        </figure>
       </div>
     </section>
 
-    <!-- our teams: one picture + discription row per team, linking to its page -->
+    <!-- what we do: one photo card per program, each links to its page -->
     <section class="section" id="teams">
       <div class="container">
         <div class="section-head">
-          <h2>Teams</h2>
+          <h2>What we do</h2>
         </div>
-
-        <div class="feature-row">
-          <div class="feature-text">
-            <h3><a class="title-link" href="scioly.html">Science Olympiad</a></h3>
-            <p>Science Olympiad is a STEM team competition. Students prepare for 23 events across biology, chemistry, physics, astronomy, Earth science and engineering, and each student works on about three of the events. These events can be a written test, a lab or a build. Teams compete at invitationals and the regional tournament, and can advance to the state and national competitions.</p>
-          </div>
-          <!-- official science olympiad logo (from soinc.org/logo_samples) -->
-          <figure class="feature-media logo-panel">
-            <img src="images/scioly-logo.png" alt="Science Olympiad logo: Exploring the World of Science" loading="lazy">
-          </figure>
-        </div>
-
-        <div class="feature-row flip">
-          <div class="feature-text">
-            <h3><a class="title-link" href="scibowl.html">Science Bowl</a></h3>
-            <p>Science Bowl is a fast buzzer competition with five members per team. It works like Jeopardy, with toss-up and bonus questions on math, physics, chemistry, biology, and Earth and space science. Each member usually specializes in one or two subjects. The team plays over six tournaments a year, in person and online.</p>
-          </div>
-          <!-- official national science bowl logo (from science.osti.gov/wdts/nsb/about/logos). dont alter it -->
-          <figure class="feature-media logo-panel logo-panel-white">
-            <img src="images/scibowl-logo.png" alt="Science Bowl logo" loading="lazy">
-          </figure>
+        <div class="home-programs">
+          <a class="program-card" href="scioly.html">
+            <img src="images/scioly-team.jpg" alt="The Tino Science Olympiad team outdoors" loading="lazy">
+            <div class="program-card-body">
+              <h3>Science Olympiad</h3>
+              <p>A team competition with 23 events across biology, chemistry, physics, astronomy, Earth science and engineering. Each student works on about three events, which can be a test, a lab or a build.</p>
+              <span class="more">Learn more →</span>
+            </div>
+          </a>
+          <a class="program-card" href="scibowl.html">
+            <img src="images/archive/scibowl-2025-26-5.jpg" alt="Science Bowl teammates in team hoodies" loading="lazy">
+            <div class="program-card-body">
+              <h3>Science Bowl</h3>
+              <p>A fast buzzer competition with five members per team. It works like Jeopardy, with toss-up and bonus questions on math and every major science.</p>
+              <span class="more">Learn more →</span>
+            </div>
+          </a>
+          <a class="program-card" href="sciencefair.html">
+            <img src="images/sciencefair-recognition.jpg" alt="Cupertino students holding certificates at Cupertino City Hall" loading="lazy">
+            <div class="program-card-body">
+              <h3>Science Fair</h3>
+              <p>We help CHS students compete at the Synopsys Championship, the Santa Clara Valley's regional science and engineering fair.</p>
+              <span class="more">Learn more →</span>
+            </div>
+          </a>
         </div>
       </div>
     </section>
 
-    <!-- upcoming meetings -->
-    <section class="section" id="meetings">
+    <!-- upcoming meetings, on a light gray band -->
+    <section class="section section-tint" id="meetings">
       <div class="container">
         <div class="section-head">
           <span class="eyebrow">2026–27</span>
@@ -209,8 +187,8 @@
       </div>
     </section>
 
-    <!-- contact -->
-    <section class="section" id="contact">
+    <!-- contact, on a light gray band -->
+    <section class="section section-tint" id="contact">
       <div class="container">
         <div class="section-head">
           <h2>Contacts</h2>
