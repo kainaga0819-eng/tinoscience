@@ -569,3 +569,6 @@ li:has(> a[href="archive.html"]) { display: none; }
   #officers .container { gap: 24px 16px; }
   #officers .officer, #officers .officer-lead .officer { width: calc((100% - 16px) / 2); }
 }
+
+/* bigger role text under officer names */
+#officers .officer .role { font-size: 1.07rem; }
