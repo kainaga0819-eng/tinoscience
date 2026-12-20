@@ -1,23 +1,9 @@
-
-
-<!-- 
- 
-
-<!doctype html> : every HTML page start with this 
-<head> : behind teh scenes info and does show on the page
-<html lang="en"> : just means the language english  
-
-<body> : everything visitors actually see 
-
-
-
--->
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Tino Science — Cupertino High School Science Club</title>
+  <title>Tino Science</title>
   <meta name="description" content="Tino Science is the Science Club at Cupertino High School, home of the Science Olympiad and Science Bowl competition teams. Learn what each team does and how to join.">
   <meta name="theme-color" content="#6B1426">
   <!-- the small logo shown in the browser tab. favicon.ico in the main folder is a backup for older browsers -->
@@ -35,7 +21,7 @@
   <!-- navigation (same on every page) -->
   <header class="nav">
     <div class="container">
-      <a class="brand" href="index.html"><img src="images/logo-mark.jpg" alt="" width="40" height="40">Tino<span>Science</span></a>
+      <a class="brand" href="index.html"><img src="images/logo-mark.jpg" alt="" width="40" height="40"><span>Tino Science</span></a>
       <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
       </button>
@@ -52,13 +38,12 @@
 
   <main id="main">
 
-    <!-- hero: maroon band with the club name, meeting info, two buttons and a club photo.
-         to swap the photo, change the src below (and the alt text) -->
+    <!-- hero: pink band with the club name, meeting info, two buttons and the atom -->
     <section class="home-hero">
       <div class="container home-hero-grid">
         <div>
           <h1>Tino Science</h1>
-          <p class="lead">The Science Club at Cupertino High School, home of our Science Olympiad and Science Bowl teams.</p>
+          <!--p class="lead">The Science Club at Cupertino High School, home of our Science Olympiad and Science Bowl teams.</p>-->
           <!-- meeting info: day, room and advisor. edit the three values below -->
           <dl class="hero-facts">
             <div><dt>Meetings</dt><dd>Tuesdays at lunch</dd></div>
@@ -67,52 +52,39 @@
           </dl>
           <div class="home-buttons">
             <a class="btn btn-gold" href="https://docs.google.com/forms/d/e/1FAIpQLSc05ne2uQ0Q5u1q0p9B20Q7kjF6CJsVdH43y1VCKbVozCAQ2Q/viewform" target="_blank" rel="noopener">Join the mailing list</a>
-            <a class="btn btn-outline" href="#join">How to join</a>
           </div>
         </div>
-        <figure class="home-hero-photo">
-          <img src="images/archive/scibowl-2025-26-1.jpg" alt="Tino Science Bowl members posing under a tree at Stanford">
-        </figure>
-      </div>
-    </section>
-
-    <!-- what we do: one photo card per program, each links to its page -->
-    <section class="section" id="teams">
-      <div class="container">
-        <div class="section-head">
-          <h2>What we do</h2>
-        </div>
-        <div class="home-programs">
-          <a class="program-card" href="scioly.html">
-            <img src="images/scioly-team.jpg" alt="The Tino Science Olympiad team outdoors" loading="lazy">
-            <div class="program-card-body">
-              <h3>Science Olympiad</h3>
-              <p>A team competition with 23 events across biology, chemistry, physics, astronomy, Earth science and engineering. Each student works on about three events, which can be a test, a lab or a build.</p>
-              <span class="more">Learn more →</span>
-            </div>
-          </a>
-          <a class="program-card" href="scibowl.html">
-            <img src="images/archive/scibowl-2025-26-5.jpg" alt="Science Bowl teammates in team hoodies" loading="lazy">
-            <div class="program-card-body">
-              <h3>Science Bowl</h3>
-              <p>A fast buzzer competition with five members per team. It works like Jeopardy, with toss-up and bonus questions on math and every major science.</p>
-              <span class="more">Learn more →</span>
-            </div>
-          </a>
-          <a class="program-card" href="sciencefair.html">
-            <img src="images/sciencefair-recognition.jpg" alt="Cupertino students holding certificates at Cupertino City Hall" loading="lazy">
-            <div class="program-card-body">
-              <h3>Science Fair</h3>
-              <p>We help CHS students compete at the Synopsys Championship, the Santa Clara Valley's regional science and engineering fair.</p>
-              <span class="more">Learn more →</span>
-            </div>
-          </a>
+        <!-- atom picture in the style of the club logo: three blue rings, a red center
+             and three yellow electrons. colors: rings #8fb1e3, center #f4665c, electrons #f6b73c -->
+        <div class="hero-visual" aria-hidden="true">
+          <svg class="atom-flat" viewBox="0 0 200 200">
+            <g fill="none" stroke="#8FB1E3" stroke-width="5">
+              <ellipse cx="100" cy="100" rx="78" ry="28" transform="rotate(9 100 100)"/>
+              <ellipse cx="100" cy="100" rx="78" ry="28" transform="rotate(55 100 100)"/>
+              <ellipse cx="100" cy="100" rx="78" ry="28" transform="rotate(-52 100 100)"/>
+            </g>
+            <g fill="none" stroke="#8FB1E3" stroke-width="2.5" stroke-linecap="round">
+              <path d="M16 78 q-4 9 -1 19"/>
+              <path d="M184 122 q4 -9 1 -19"/>
+              <path d="M62 22 q7 -5 15 -4"/>
+              <path d="M138 178 q-7 5 -15 4"/>
+              <path d="M150 30 q6 5 8 12"/>
+              <path d="M50 170 q-6 -5 -8 -12"/>
+            </g>
+            <circle cx="100" cy="100" r="15" fill="#F4665C"/>
+            <path d="M92 97 a9 9 0 0 1 8 -6" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" opacity="0.85"/>
+            <g fill="#F6B73C">
+              <g transform="rotate(9 100 100)"><circle cx="173.3" cy="90.4" r="7"/></g>
+              <g transform="rotate(55 100 100)"><circle cx="26.7" cy="90.4" r="7"/></g>
+              <g transform="rotate(-52 100 100)"><circle cx="93.2" cy="72.1" r="6"/></g>
+            </g>
+          </svg>
         </div>
       </div>
     </section>
 
-    <!-- upcoming meetings, on a light gray band -->
-    <section class="section section-tint" id="meetings">
+    <!-- upcoming meetings -->
+    <section class="section" id="meetings">
       <div class="container">
         <div class="section-head">
           <span class="eyebrow">2026–27</span>
@@ -133,57 +105,82 @@
       </div>
     </section>
 
-    <!-- tryouts and how to join -->
-    <section class="section" id="join">
+    <!-- explore: one logo card per program, each links to its page. on a light gray band -->
+    <section class="section section-tint" id="teams">
       <div class="container">
         <div class="section-head">
-          <h2>Tryouts</h2>
+          <h2>Explore</h2>
+        </div>
+        <div class="home-programs">
+          <a class="program-card" href="scioly.html">
+            <img class="program-logo" src="images/scioly-logo.png" alt="Science Olympiad logo" loading="lazy">
+            <div class="program-card-body">
+              <h3>Science Olympiad</h3>
+              <p>A team competition with 23 events across biology, chemistry, physics, astronomy, Earth science and engineering. Each student works on about three events, which can be a test, a lab or a build.</p>
+              <span class="more">Learn more →</span>
+            </div>
+          </a>
+          <a class="program-card" href="scibowl.html">
+            <img class="program-logo" src="images/scibowl-logo.png" alt="National Science Bowl logo" loading="lazy">
+            <div class="program-card-body">
+              <h3>Science Bowl</h3>
+              <p>A fast buzzer competition with five members per team. It works like Jeopardy, with toss-up and bonus questions on math and every major science.</p>
+              <span class="more">Learn more →</span>
+            </div>
+          </a>
+          <a class="program-card" href="sciencefair.html">
+            <img class="program-logo" src="images/scvsefa-logo.png" alt="Santa Clara Valley Science and Engineering Fair Association seal" loading="lazy">
+            <div class="program-card-body">
+              <h3>Science Fair</h3>
+              <p>We help CHS students compete at the Synopsys Championship, the Santa Clara Valley's regional science and engineering fair.</p>
+              <span class="more">Learn more →</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- faq, including how tryouts work. to add a question, copy one <details class="faq"> block -->
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section-head">
+          <h2>FAQ</h2>
+        </div>
+        <details class="faq">
+          <summary>How do tryouts work?</summary>
           <p>Both teams hold tryouts near the start of the school year. Dates and details are announced on Tino News Today (TNT) and on each team's Instagram account.</p>
-        </div>
-        <div class="grid-2">
-          <div class="card">
-            <h3>Science Olympiad</h3>
-            <ol class="steps">
-              <li><strong>Take the tryout test.</strong> It is usually held in September and checks fundamental knowledge.</li>
-              <li><strong>Holistic review.</strong> The test matters, but officers also consider past achievements, experience and progress during summer sessions.</li>
-              <li><strong>Team selection.</strong> Two teams of 15 are formed.</li>
-            </ol>
-          </div>
-          <div class="card">
-            <h3>Science Bowl</h3>
-            <ol class="steps">
-              <li><strong>Pick your subjects.</strong> Tryouts are done by subject, so you can try out for just one, such as chemistry, or for all of them.</li>
-              <li><strong>Watch for the announcement.</strong> Tryouts are at the beginning of the year and the format can change. Check <a href="https://www.instagram.com/tinosciencebowl" target="_blank" rel="noopener">@tinosciencebowl</a> and Tino News Today.</li>
-            </ol>
-          </div>
-        </div>
-        <div class="grid-2 faq-block">
-          <div class="section-head">
-            <h2>Questions</h2>
-          </div>
-          <div>
-            <details class="faq">
-              <summary>Do I need experience to try out?</summary>
-              <p>Tryouts are open to students of all grades and experience levels!</p>
-            </details>
-            <details class="faq">
-              <summary>Can I try out for both teams?</summary>
-              <p>Yes, provided you can handle the time commitment if you make both.</p>
-            </details>
-            <details class="faq">
-              <summary>What is the time commitment?</summary>
-              <p>SciBowl practices twice a week plus team bonding. SciOly partners set their own study routine, and teams must attend every invitational and the March regional.</p>
-            </details>
-            <details class="faq">
-              <summary>Who do I ask if I have questions?</summary>
-              <p>You can contact either team directly using the details in the <a href="#contact">Contacts section</a>. For general questions about the club, email <a href="mailto:tinoscienceclub@gmail.com">tinoscienceclub@gmail.com</a>.</p>
-            </details>
-            <details class="faq">
-              <summary>Can I take olympiad exams like F=ma, USABO or USNCO through the club?</summary>
-              <p>Yes, for CHS students only. If you are interested, email <a href="mailto:tinoscienceclub@gmail.com">tinoscienceclub@gmail.com</a>.</p>
-            </details>
-          </div>
-        </div>
+          <h4 class="faq-sub">Science Olympiad</h4>
+          <ol class="steps">
+            <li><strong>Take the tryout test.</strong> It is usually held in September and checks fundamental knowledge.</li>
+            <li><strong>Holistic review.</strong> The test matters, but officers also consider past achievements, experience and progress during summer sessions.</li>
+            <li><strong>Team selection.</strong> Two teams of 15 are formed.</li>
+          </ol>
+          <h4 class="faq-sub">Science Bowl</h4>
+          <ol class="steps">
+            <li><strong>Pick your subjects.</strong> Tryouts are done by subject, so you can try out for just one, such as chemistry, or for all of them.</li>
+            <li><strong>Watch for the announcement.</strong> Tryouts are at the beginning of the year and the format can change. Check <a href="https://www.instagram.com/tinosciencebowl" target="_blank" rel="noopener">@tinosciencebowl</a> and Tino News Today.</li>
+          </ol>
+        </details>
+        <details class="faq">
+          <summary>Do I need experience to try out?</summary>
+          <p>Tryouts are open to students of all grades and experience levels!</p>
+        </details>
+        <details class="faq">
+          <summary>Can I try out for both teams?</summary>
+          <p>Yes, provided you can handle the time commitment if you make both.</p>
+        </details>
+        <details class="faq">
+          <summary>What is the time commitment?</summary>
+          <p>SciBowl practices twice a week plus team bonding. SciOly partners set their own study routine, and teams must attend every invitational and the March regional.</p>
+        </details>
+        <details class="faq">
+          <summary>Who do I ask if I have questions?</summary>
+          <p>You can contact either team directly using the details in the <a href="#contact">Contacts section</a>. For general questions about the club, email <a href="mailto:tinoscienceclub@gmail.com">tinoscienceclub@gmail.com</a>.</p>
+        </details>
+        <details class="faq">
+          <summary>Can I take Olympiad exams like F=ma, USABO or USNCO through the club?</summary>
+          <p>Yes, for CHS students only. If you are interested, email <a href="mailto:tinoscienceclub@gmail.com">tinoscienceclub@gmail.com</a>.</p>
+        </details>
       </div>
     </section>
 
@@ -273,7 +270,7 @@
           </ul>
         </div>
       </div>
-      <p class="footer-bottom">© <span data-year>2026</span> Tino Science · Cupertino High School</p>
+      
     </div>
   </footer>
 

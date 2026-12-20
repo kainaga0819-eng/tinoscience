@@ -391,34 +391,28 @@ table.schedule td.schedule-message { font-weight: 400; color: var(--muted); whit
   html { scroll-behavior: auto; }
 }
 
-
-/* hero: solid maroon, big white title, club photo on the right */
-.home-hero { background: var(--navy); color: var(--on-navy); }
+/* hero: light pink band, big maroon title, atom drawing on the right */
+.home-hero { background: var(--band); border-bottom: 1px solid var(--border); }
 .home-hero-grid {
   display: grid;
-  grid-template-columns: 1.1fr 0.9fr;
+  grid-template-columns: 1.3fr 0.7fr;
   align-items: center;
-  gap: 56px;
-  padding: 80px 0;
+  gap: 48px;
+  padding: 72px 0;
 }
 .home-hero h1 {
-  color: #fff;
   font-size: clamp(2.4rem, 5vw, 3.6rem);
   font-weight: 800;
   letter-spacing: -0.02em;
   margin-bottom: 14px;
 }
-.home-hero .lead { color: var(--on-navy); font-size: 1.15rem; margin: 0; }
-.home-hero .hero-facts dt { color: var(--accent); }
-.home-hero .hero-facts dd { color: #fff; }
-.home-hero-photo { margin: 0; }
-.home-hero-photo img {
-  width: 100%;
-  aspect-ratio: 4 / 3;
-  object-fit: cover;
-  border-radius: 12px;
-  border: 4px solid var(--accent);
-}
+.home-hero .lead { font-size: 1.15rem; margin: 0; }
+.home-hero .hero-visual { max-width: 280px; }
+
+/* meeting day, room and advisor, a bit bigger than on the other pages */
+.home-hero .hero-facts { gap: 16px 48px; }
+.home-hero .hero-facts dt { font-size: 0.85rem; color: var(--text); }
+.home-hero .hero-facts dd { font-size: 1.25rem; font-weight: 600; }
 
 /* buttons in the hero */
 .home-buttons { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
@@ -432,13 +426,18 @@ table.schedule td.schedule-message { font-weight: 400; color: var(--muted); whit
 }
 .btn-gold { background: var(--accent); color: var(--navy); }
 .btn-gold:hover { background: var(--accent-hover); }
-.btn-outline { border: 1.5px solid var(--on-navy); color: var(--on-navy); }
-.btn-outline:hover { background: rgba(255, 255, 255, 0.1); }
+.btn-outline { border: 1.5px solid var(--heading); color: var(--heading); }
+.btn-outline:hover { background: rgba(var(--navy-rgb), 0.08); }
+
+/* faq: the tryouts question has a small heading for each team above its steps */
+details.faq .faq-sub { font-size: 0.95rem; margin: 18px 0 8px; }
+details.faq .steps { margin-top: 0; }
 
 /* bigger section titles on the homepage, and no gray line between sections */
 .home h2 { font-size: 1.7rem; font-weight: 700; }
+/*
 .home .section + .section { border-top: 0; }
-.home .section-tint { background: var(--bg-soft); }
+.home .section-tint { background: var(--bg-soft); } */
 
 /* what we do: one photo card per program, the whole card is a link */
 .home-programs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
@@ -455,6 +454,8 @@ table.schedule td.schedule-message { font-weight: 400; color: var(--muted); whit
 }
 .program-card:hover { transform: translateY(-3px); box-shadow: 0 10px 24px rgba(0, 0, 0, 0.08); }
 .program-card img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+/* logos shrink to fit inside the box instead of getting cropped */
+.program-card .program-logo { object-fit: contain; padding: 32px; background: #fff; }
 .program-card-body { padding: 20px; border-top: 4px solid var(--accent); flex: 1; display: flex; flex-direction: column; }
 .program-card h3 { font-size: 1.15rem; margin-bottom: 8px; }
 .program-card p { font-size: 0.95rem; margin: 0 0 14px; }
@@ -468,3 +469,8 @@ table.schedule td.schedule-message { font-weight: 400; color: var(--muted); whit
   .home-hero-grid { grid-template-columns: 1fr; gap: 32px; padding: 48px 0; }
   .home-programs { grid-template-columns: 1fr; }
 }
+
+/* trying to fix homepage spacing */
+.home-hero-grid { padding: 56px 0; }
+.home .section { padding: 48px 0; }
+.home .section-head { margin-bottom: 24px; }
