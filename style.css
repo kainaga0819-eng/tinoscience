@@ -483,16 +483,8 @@ details.faq .steps { margin-top: 0; }
 .home-hero-grid { padding: 48px 0; }
 .home-hero .hero-visual { max-width: 240px; }
 
-/* ===== footer (every page) =====
-   club blurb on the left, page links spread into a grid on the right */
-.footer-grid { display: flex; justify-content: space-between; align-items: center; gap: 24px 48px; flex-wrap: wrap; }
-.footer h4 { display: none; }  /* the "pages" label isn't needed */
-.footer-grid ul { display: flex; flex-wrap: wrap; gap: 8px 28px; }
-.footer-grid li { margin: 0; }
 @media (max-width: 720px) {
   .home-hero-grid { padding: 40px 0; }
-  .footer-grid { grid-template-columns: 1fr; }
-  .footer-grid ul { grid-template-columns: repeat(2, max-content); }
 }
 
 /* bigger "2026–27" label above section titles on the homepage */
@@ -516,3 +508,18 @@ details.faq .steps { margin-top: 0; }
 
 /* im archiving the archives for now but we can bring it back later once we have like more stuff to put on it */
 li:has(> a[href="archive.html"]) { display: none; }
+
+/* banner color behind page titles (every page) */
+:root { --band: #F7E3E7; }
+
+/* banner layout with the blurb */
+.home-hero-grid { grid-template-columns: 1fr 220px; gap: 56px; padding: 56px 0; }
+.home-hero h1 { margin-bottom: 16px; }
+.home-hero .lead { font-size: 1rem; line-height: 1.7; max-width: 640px; }
+.home-hero .hero-facts { margin-top: 24px; }
+.home-buttons { margin-top: 24px; }
+.home-hero .hero-visual { max-width: 220px; }
+
+@media (max-width: 720px) {
+  .home-hero-grid { grid-template-columns: 1fr; padding: 40px 0; }
+}
