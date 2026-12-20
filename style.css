@@ -391,6 +391,7 @@ table.schedule td.schedule-message { font-weight: 400; color: var(--muted); whit
   html { scroll-behavior: auto; }
 }
 
+/* all my changes below this!! */
 /* hero: light pink band, big maroon title, atom drawing on the right */
 .home-hero { background: var(--band); border-bottom: 1px solid var(--border); }
 .home-hero-grid {
@@ -435,9 +436,6 @@ details.faq .steps { margin-top: 0; }
 
 /* bigger section titles on the homepage, and no gray line between sections */
 .home h2 { font-size: 1.7rem; font-weight: 700; }
-/*
-.home .section + .section { border-top: 0; }
-.home .section-tint { background: var(--bg-soft); } */
 
 /* what we do: one photo card per program, the whole card is a link */
 .home-programs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
@@ -470,7 +468,51 @@ details.faq .steps { margin-top: 0; }
   .home-programs { grid-template-columns: 1fr; }
 }
 
-/* trying to fix homepage spacing */
+/* tighter spacing on the homepage */
 .home-hero-grid { padding: 56px 0; }
 .home .section { padding: 48px 0; }
 .home .section-head { margin-bottom: 24px; }
+
+/* bigger homepage banner and button */
+.home-hero-grid { padding: 80px 0; }
+.home-hero h1 { font-size: clamp(2.8rem, 6vw, 4.2rem); }
+.home-hero .hero-visual { max-width: 340px; }
+.home-buttons .btn { padding: 16px 30px; font-size: 1.05rem; }
+
+/* shorter banner with a smaller atom. the title and text stay the same size */
+.home-hero-grid { padding: 48px 0; }
+.home-hero .hero-visual { max-width: 240px; }
+
+/* ===== footer (every page) =====
+   club blurb on the left, page links spread into a grid on the right */
+.footer-grid { display: flex; justify-content: space-between; align-items: center; gap: 24px 48px; flex-wrap: wrap; }
+.footer h4 { display: none; }  /* the "pages" label isn't needed */
+.footer-grid ul { display: flex; flex-wrap: wrap; gap: 8px 28px; }
+.footer-grid li { margin: 0; }
+@media (max-width: 720px) {
+  .home-hero-grid { padding: 40px 0; }
+  .footer-grid { grid-template-columns: 1fr; }
+  .footer-grid ul { grid-template-columns: repeat(2, max-content); }
+}
+
+/* bigger "2026–27" label above section titles on the homepage */
+.home .eyebrow { font-size: 1.0rem; }
+
+/* smaller text in the homepage banner */
+.home-hero h1 { font-size: clamp(2.2rem, 4.5vw, 3rem); }
+.home-hero .hero-facts dd { font-size: 1.1rem; }
+.home-buttons .btn { padding: 13px 24px; font-size: 1rem; }
+
+/* taller top menu bar with slightly bigger text (every page) */
+.nav .container { min-height: 64px; }
+.nav .brand { font-size: 1.1rem; }
+.nav .brand img { width: 28px; height: 28px; }
+.nav-links { gap: 24px; }
+.nav-links a { font-size: 0.95rem; }
+
+/* bigger menu text in the top bar */
+.nav .brand { font-size: 1.2rem; }
+.nav-links a { font-size: 1.05rem; }
+
+/* im archiving the archives for now but we can bring it back later once we have like more stuff to put on it */
+li:has(> a[href="archive.html"]) { display: none; }
