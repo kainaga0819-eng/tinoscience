@@ -536,3 +536,8 @@ li:has(> a[href="archive.html"]) { display: none; }
 
 .home-hero-grid { grid-template-columns: 1fr 300px; }
 .home-hero .hero-visual { max-width: 300px; }
+
+/* mailing list button in the footer (every page) */
+.footer-btn { margin-top: 16px; }
+.footer .btn-gold { color: var(--navy); }
+.footer .btn-gold:hover { color: var(--navy); text-decoration: none; }
