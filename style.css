@@ -390,3 +390,194 @@ table.schedule td.schedule-message { font-weight: 400; color: var(--muted); whit
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
 }
+
+/* all my changes below this!! */
+/* hero: light pink band, big maroon title, atom drawing on the right */
+.home-hero { background: var(--band); border-bottom: 1px solid var(--border); }
+.home-hero-grid {
+  display: grid;
+  grid-template-columns: 1.3fr 0.7fr;
+  align-items: center;
+  gap: 48px;
+  padding: 72px 0;
+}
+.home-hero h1 {
+  font-size: clamp(2.4rem, 5vw, 3.6rem);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  margin-bottom: 14px;
+}
+.home-hero .lead { font-size: 1.15rem; margin: 0; }
+.home-hero .hero-visual { max-width: 280px; }
+
+/* meeting day, room and advisor, a bit bigger than on the other pages */
+.home-hero .hero-facts { gap: 16px 48px; }
+.home-hero .hero-facts dt { font-size: 0.85rem; color: var(--text); }
+.home-hero .hero-facts dd { font-size: 1.25rem; font-weight: 600; }
+
+/* buttons in the hero */
+.home-buttons { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
+.btn {
+  display: inline-block;
+  padding: 12px 22px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  text-decoration: none;
+}
+.btn-gold { background: var(--accent); color: var(--navy); }
+.btn-gold:hover { background: var(--accent-hover); }
+.btn-outline { border: 1.5px solid var(--heading); color: var(--heading); }
+.btn-outline:hover { background: rgba(var(--navy-rgb), 0.08); }
+
+/* faq: the tryouts question has a small heading for each team above its steps */
+details.faq .faq-sub { font-size: 0.95rem; margin: 18px 0 8px; }
+details.faq .steps { margin-top: 0; }
+
+/* bigger section titles on the homepage, and no gray line between sections */
+.home h2 { font-size: 1.7rem; font-weight: 700; }
+
+/* what we do: one photo card per program, the whole card is a link */
+.home-programs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.program-card {
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  overflow: hidden;
+  color: var(--text);
+  text-decoration: none;
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+.program-card:hover { transform: translateY(-3px); box-shadow: 0 10px 24px rgba(0, 0, 0, 0.08); }
+.program-card img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+/* logos shrink to fit inside the box instead of getting cropped */
+.program-card .program-logo { object-fit: contain; padding: 32px; background: #fff; }
+.program-card-body { padding: 20px; border-top: 4px solid var(--accent); flex: 1; display: flex; flex-direction: column; }
+.program-card h3 { font-size: 1.15rem; margin-bottom: 8px; }
+.program-card p { font-size: 0.95rem; margin: 0 0 14px; }
+.program-card .more { margin-top: auto; font-weight: 600; font-size: 0.9rem; color: var(--heading); }
+
+/* phones and small screens */
+@media (max-width: 960px) {
+  .home-programs { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 720px) {
+  .home-hero-grid { grid-template-columns: 1fr; gap: 32px; padding: 48px 0; }
+  .home-programs { grid-template-columns: 1fr; }
+}
+
+/* tighter spacing on the homepage */
+.home-hero-grid { padding: 56px 0; }
+.home .section { padding: 48px 0; }
+.home .section-head { margin-bottom: 24px; }
+
+/* bigger homepage banner and button */
+.home-hero-grid { padding: 80px 0; }
+.home-hero h1 { font-size: clamp(2.8rem, 6vw, 4.2rem); }
+.home-hero .hero-visual { max-width: 340px; }
+.home-buttons .btn { padding: 16px 30px; font-size: 1.05rem; }
+
+/* shorter banner with a smaller atom. the title and text stay the same size */
+.home-hero-grid { padding: 48px 0; }
+.home-hero .hero-visual { max-width: 240px; }
+
+@media (max-width: 720px) {
+  .home-hero-grid { padding: 40px 0; }
+}
+
+/* bigger "2026–27" label above section titles on the homepage */
+.home .eyebrow { font-size: 1.0rem; }
+
+/* smaller text in the homepage banner */
+.home-hero h1 { font-size: clamp(2.2rem, 4.5vw, 3rem); }
+.home-hero .hero-facts dd { font-size: 1.1rem; }
+.home-buttons .btn { padding: 13px 24px; font-size: 1rem; }
+
+/* taller top menu bar with slightly bigger text (every page) */
+.nav .container { min-height: 64px; }
+.nav .brand { font-size: 1.1rem; }
+.nav .brand img { width: 28px; height: 28px; }
+.nav-links { gap: 24px; }
+.nav-links a { font-size: 0.95rem; }
+
+/* bigger menu text in the top bar */
+.nav .brand { font-size: 1.2rem; }
+.nav-links a { font-size: 1.05rem; }
+
+/* im archiving the archives for now but we can bring it back later once we have like more stuff to put on it */
+li:has(> a[href="archive.html"]) { display: none; }
+
+/* banner color behind page titles (every page) */
+:root { --band: #F7E3E7; }
+
+/* banner layout with the blurb */
+.home-hero-grid { grid-template-columns: 1fr 220px; gap: 56px; padding: 56px 0; }
+.home-hero h1 { margin-bottom: 16px; }
+.home-hero .lead { font-size: 1rem; line-height: 1.7; max-width: 640px; }
+.home-hero .hero-facts { margin-top: 24px; }
+.home-buttons { margin-top: 24px; }
+.home-hero .hero-visual { max-width: 220px; }
+
+@media (max-width: 720px) {
+  .home-hero-grid { grid-template-columns: 1fr; padding: 40px 0; }
+}
+
+/* bigger atom, with the mailing list button centered under it */
+.home-hero-grid { grid-template-columns: 1fr 300px; }
+.home-hero .hero-visual { max-width: 300px; }
+.home-hero-side { display: flex; flex-direction: column; align-items: center; }
+.home-hero-side .home-buttons { justify-content: center; margin-top: 8px; }
+@media (max-width: 720px) {
+  .home-hero-grid { grid-template-columns: 1fr; }
+  .home-hero-side { align-items: flex-start; }
+}
+
+.home-hero-grid { grid-template-columns: 1fr 300px; }
+.home-hero .hero-visual { max-width: 300px; }
+
+/* mailing list button in the footer (every page) */
+.footer-btn { margin-top: 16px; }
+.footer .btn-gold { color: var(--navy); }
+.footer .btn-gold:hover { color: var(--navy); text-decoration: none; }
+
+/* officers page: even rows of cards, last row centered */
+#officers .container {
+  --max: 960px;
+  display: flex; flex-wrap: wrap; justify-content: center;
+  gap: 32px 24px;
+}
+#officers .officer-groups,
+#officers .officer-group,
+#officers .officer-cards { display: contents; }
+#officers .officer-group-title { display: none; }
+#officers .officer,
+#officers .officer-lead .officer { width: calc((100% - 72px) / 4); text-align: left; }
+#officers .avatar,
+#officers .officer-lead .avatar {
+  width: 100%; height: auto; aspect-ratio: 1 / 1;
+  border-radius: 4px; margin: 0 0 12px;
+  font-size: 2.4rem;
+}
+#officers .officer h3,
+#officers .officer-lead h3 { font-size: 1.05rem; margin-bottom: 2px; }
+@media (max-width: 960px) {
+  #officers .officer, #officers .officer-lead .officer { width: calc((100% - 48px) / 3); }
+}
+@media (max-width: 720px) {
+  #officers .container { gap: 24px 16px; }
+  #officers .officer, #officers .officer-lead .officer { width: calc((100% - 16px) / 2); }
+}
+
+/* bigger role text under officer names */
+#officers .officer .role { font-size: 1.07rem; }
+
+/* phones: the homepage banner is one full-width column. this has to stay at the
+   end of the file, after the "1fr 300px" desktop rules above, or they win */
+@media (max-width: 720px) {
+  .home-hero-grid { grid-template-columns: 1fr; gap: 0; }
+  .home-hero .lead { max-width: none; }
+  .home-hero-side .home-buttons { margin-top: 24px; }
+  .home-programs { grid-template-columns: 1fr; }
+}
