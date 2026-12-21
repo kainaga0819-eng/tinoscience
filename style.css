@@ -572,3 +572,12 @@ li:has(> a[href="archive.html"]) { display: none; }
 
 /* bigger role text under officer names */
 #officers .officer .role { font-size: 1.07rem; }
+
+/* phones: the homepage banner is one full-width column. this has to stay at the
+   end of the file, after the "1fr 300px" desktop rules above, or they win */
+@media (max-width: 720px) {
+  .home-hero-grid { grid-template-columns: 1fr; gap: 0; }
+  .home-hero .lead { max-width: none; }
+  .home-hero-side .home-buttons { margin-top: 24px; }
+  .home-programs { grid-template-columns: 1fr; }
+}
