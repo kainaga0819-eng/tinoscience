@@ -152,7 +152,7 @@ function showMeetings(meetings) {
   meetingsBody.textContent = '';
   for (let i = 0; i < meetings.length; i++) {
     const m = meetings[i];
-    const cells = [MONTHS[m.date.getMonth()] + ' ' + m.date.getDate(), m.time, m.location, m.topic, m.leads];
+    const cells = [MONTHS[m.date.getMonth()] + ' ' + m.date.getDate(), m.time, m.location, m.topic];
     const tr = document.createElement('tr');
     for (let c = 0; c < cells.length; c++) {
       const td = document.createElement('td');
@@ -167,7 +167,7 @@ function showMessage(text) {
   meetingsBody.textContent = '';
   const tr = document.createElement('tr');
   const td = document.createElement('td');
-  td.colSpan = 5;
+  td.colSpan = 4;
   td.className = 'schedule-message';
   td.textContent = text;
   tr.appendChild(td);
